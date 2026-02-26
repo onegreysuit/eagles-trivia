@@ -1,0 +1,5990 @@
+[
+  {
+    "question": "What year did the Eagles win their first Super Bowl?",
+    "options": [
+      "2018",
+      "2017",
+      "2016",
+      "2015"
+    ],
+    "answer": "2018",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who caught the famous 'Philly Special' touchdown pass in Super Bowl LII?",
+    "options": [
+      "Trey Burton",
+      "Nick Foles",
+      "Zach Ertz",
+      "Alshon Jeffery"
+    ],
+    "answer": "Nick Foles",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who threw the 'Philly Special' pass to Nick Foles?",
+    "options": [
+      "Trey Burton",
+      "Corey Clement",
+      "LeGarrette Blount",
+      "Nelson Agholor"
+    ],
+    "answer": "Trey Burton",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the final score of Super Bowl LII?",
+    "options": [
+      "41-33",
+      "38-33",
+      "41-30",
+      "35-33"
+    ],
+    "answer": "41-33",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who did the Eagles defeat in Super Bowl LII?",
+    "options": [
+      "New England Patriots",
+      "Kansas City Chiefs",
+      "Pittsburgh Steelers",
+      "Dallas Cowboys"
+    ],
+    "answer": "New England Patriots",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles player had the game-winning strip sack in Super Bowl LII?",
+    "options": [
+      "Brandon Graham",
+      "Fletcher Cox",
+      "Chris Long",
+      "Vinny Curry"
+    ],
+    "answer": "Brandon Graham",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was named Super Bowl LII MVP?",
+    "options": [
+      "Nick Foles",
+      "Zach Ertz",
+      "Brandon Graham",
+      "Jay Ajayi"
+    ],
+    "answer": "Nick Foles",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what Super Bowl did the Eagles lose to the Raiders after the 1980 season?",
+    "options": [
+      "Super Bowl XV",
+      "Super Bowl XIV",
+      "Super Bowl XVI",
+      "Super Bowl XIII"
+    ],
+    "answer": "Super Bowl XV",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Eagles' quarterback in Super Bowl XV?",
+    "options": [
+      "Ron Jaworski",
+      "Randall Cunningham",
+      "Donovan McNabb",
+      "Norm Van Brocklin"
+    ],
+    "answer": "Ron Jaworski",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In which Super Bowl did the Eagles lose to the Patriots after the 2004 season?",
+    "options": [
+      "Super Bowl XXXIX",
+      "Super Bowl XXXVIII",
+      "Super Bowl XL",
+      "Super Bowl XXXVII"
+    ],
+    "answer": "Super Bowl XXXIX",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Eagles' quarterback in Super Bowl XXXIX?",
+    "options": [
+      "Donovan McNabb",
+      "Michael Vick",
+      "Randall Cunningham",
+      "Ron Jaworski"
+    ],
+    "answer": "Donovan McNabb",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which receiver had 122 yards in Super Bowl XXXIX despite the loss?",
+    "options": [
+      "Terrell Owens",
+      "Todd Pinkston",
+      "Freddie Mitchell",
+      "Greg Lewis"
+    ],
+    "answer": "Terrell Owens",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Terrell Owens played in Super Bowl XXXIX just weeks after surgery on what?",
+    "options": [
+      "Broken ankle",
+      "Torn ACL",
+      "Broken leg",
+      "Dislocated shoulder"
+    ],
+    "answer": "Broken ankle",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Super Bowl LVII (2023), which team beat the Eagles?",
+    "options": [
+      "Kansas City Chiefs",
+      "Buffalo Bills",
+      "Cincinnati Bengals",
+      "San Francisco 49ers"
+    ],
+    "answer": "Kansas City Chiefs",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the final score of Super Bowl LVII?",
+    "options": [
+      "38-35",
+      "35-31",
+      "41-35",
+      "38-31"
+    ],
+    "answer": "38-35",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many rushing touchdowns did Jalen Hurts score in Super Bowl LVII?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many total yards did Jalen Hurts have in Super Bowl LVII?",
+    "options": [
+      "374",
+      "304",
+      "350",
+      "280"
+    ],
+    "answer": "374",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Before the Super Bowl era, how many NFL Championships did the Eagles win?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year did the Eagles win their first NFL Championship?",
+    "options": [
+      "1948",
+      "1949",
+      "1947",
+      "1950"
+    ],
+    "answer": "1948",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which team did the Eagles defeat in the 1948 NFL Championship in a blizzard?",
+    "options": [
+      "Chicago Cardinals",
+      "Chicago Bears",
+      "Cleveland Browns",
+      "New York Giants"
+    ],
+    "answer": "Chicago Cardinals",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who kicked the game-winning field goal for the Eagles in the 2022 NFC Championship?",
+    "options": [
+      "Jake Elliott",
+      "Cody Parkey",
+      "David Akers",
+      "Alex Henery"
+    ],
+    "answer": "Jake Elliott",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was Zach Ertz's key play in the final scoring drive of Super Bowl LII?",
+    "options": [
+      "Caught the go-ahead touchdown",
+      "Made a key block",
+      "Recovered a fumble",
+      "Threw a pass"
+    ],
+    "answer": "Caught the go-ahead touchdown",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Eagles' head coach during Super Bowl XXXIX?",
+    "options": [
+      "Andy Reid",
+      "Doug Pederson",
+      "Dick Vermeil",
+      "Ray Rhodes"
+    ],
+    "answer": "Andy Reid",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player had an interception returned for a TD in Super Bowl LII?",
+    "options": [
+      "Patrick Robinson",
+      "Malcolm Jenkins",
+      "Jalen Mills",
+      "Ronald Darby"
+    ],
+    "answer": "Patrick Robinson",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles won back-to-back NFL Championships in which years?",
+    "options": [
+      "1948-1949",
+      "1949-1950",
+      "1947-1948",
+      "1960-1961"
+    ],
+    "answer": "1948-1949",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the star running back who led the Eagles to their 1948 and 1949 titles?",
+    "options": [
+      "Steve Van Buren",
+      "Tommy Thompson",
+      "Pete Pihos",
+      "Chuck Bednarik"
+    ],
+    "answer": "Steve Van Buren",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which legendary Eagle played in the 1960 NFL Championship Game?",
+    "options": [
+      "Chuck Bednarik",
+      "Reggie White",
+      "Steve Van Buren",
+      "Brian Dawkins"
+    ],
+    "answer": "Chuck Bednarik",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many Super Bowl appearances have the Eagles made in total?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is the Eagles' all-time leading scorer?",
+    "options": [
+      "David Akers",
+      "Bobby Walston",
+      "Jake Elliott",
+      "Alex Henery"
+    ],
+    "answer": "David Akers",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who holds the Eagles' single-season passing yards record?",
+    "options": [
+      "Donovan McNabb",
+      "Carson Wentz",
+      "Jalen Hurts",
+      "Randall Cunningham"
+    ],
+    "answer": "Jalen Hurts",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player is known as 'Weapon X'?",
+    "options": [
+      "Brian Dawkins",
+      "Troy Vincent",
+      "Lito Sheppard",
+      "Seth Joyner"
+    ],
+    "answer": "Brian Dawkins",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Reggie White played how many seasons with the Eagles?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "7"
+    ],
+    "answer": "8",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was Reggie White's nickname?",
+    "options": [
+      "The Minister of Defense",
+      "The Secretary of Defense",
+      "The General",
+      "The Preacher"
+    ],
+    "answer": "The Minister of Defense",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the first Eagle to rush for 1,000 yards in a season?",
+    "options": [
+      "Steve Van Buren",
+      "Wilbert Montgomery",
+      "Timmy Brown",
+      "Tom Woodeshick"
+    ],
+    "answer": "Steve Van Buren",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB was known for scrambling and wore #12?",
+    "options": [
+      "Randall Cunningham",
+      "Donovan McNabb",
+      "Michael Vick",
+      "Nick Foles"
+    ],
+    "answer": "Randall Cunningham",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who holds the Eagles' all-time rushing record?",
+    "options": [
+      "LeSean McCoy",
+      "Wilbert Montgomery",
+      "Duce Staley",
+      "Brian Westbrook"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "DeSean Jackson's miraculous punt return TD against the Giants in 2010 is called what?",
+    "options": [
+      "Miracle at the Meadowlands II",
+      "The Miracle Punt",
+      "The Jackson Special",
+      "New Meadowlands Miracle"
+    ],
+    "answer": "Miracle at the Meadowlands II",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles running back was nicknamed 'Shady'?",
+    "options": [
+      "LeSean McCoy",
+      "Brian Westbrook",
+      "Duce Staley",
+      "Correll Buckhalter"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles player was the 2021 first-round pick from Alabama who became a star WR?",
+    "options": [
+      "DeVonta Smith",
+      "Jalen Reagor",
+      "Jalen Hurts",
+      "Brandon Graham"
+    ],
+    "answer": "DeVonta Smith",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which position did Chuck Bednarik play?",
+    "options": [
+      "Center and linebacker",
+      "Quarterback",
+      "Running back",
+      "Wide receiver"
+    ],
+    "answer": "Center and linebacker",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Chuck Bednarik was known as the last great what?",
+    "options": [
+      "60-minute man",
+      "Iron man",
+      "Two-way player",
+      "Gridiron warrior"
+    ],
+    "answer": "60-minute man",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles safety was inducted into the Hall of Fame in 2012?",
+    "options": [
+      "Brian Dawkins",
+      "Troy Vincent",
+      "Wes Hopkins",
+      "Andre Waters"
+    ],
+    "answer": "Brian Dawkins",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is the Eagles' all-time leader in receptions?",
+    "options": [
+      "Harold Carmichael",
+      "Pete Retzlaff",
+      "Zach Ertz",
+      "Brian Westbrook"
+    ],
+    "answer": "Harold Carmichael",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB threw 7 touchdowns in a single game in 2013?",
+    "options": [
+      "Nick Foles",
+      "Michael Vick",
+      "Donovan McNabb",
+      "Carson Wentz"
+    ],
+    "answer": "Nick Foles",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which controversial receiver played one full season with the Eagles in 2004?",
+    "options": [
+      "Terrell Owens",
+      "Randy Moss",
+      "Chad Johnson",
+      "Antonio Brown"
+    ],
+    "answer": "Terrell Owens",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the Eagles' starting quarterback from 1999-2009?",
+    "options": [
+      "Donovan McNabb",
+      "Michael Vick",
+      "Jeff Garcia",
+      "A.J. Feeley"
+    ],
+    "answer": "Donovan McNabb",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles fans infamously booed Donovan McNabb on draft day because they wanted whom?",
+    "options": [
+      "Ricky Williams",
+      "Tim Couch",
+      "Daunte Culpepper",
+      "Edgerrin James"
+    ],
+    "answer": "Ricky Williams",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles kicker made a 61-yard field goal as a rookie in 2017?",
+    "options": [
+      "Jake Elliott",
+      "David Akers",
+      "Cody Parkey",
+      "Alex Henery"
+    ],
+    "answer": "Jake Elliott",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which defensive tackle anchored the Eagles' D-line in the 2010s and 2020s?",
+    "options": [
+      "Fletcher Cox",
+      "Javon Hargrave",
+      "Haloti Ngata",
+      "Mike Patterson"
+    ],
+    "answer": "Fletcher Cox",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did Carson Wentz attend?",
+    "options": [
+      "North Dakota State",
+      "Clemson",
+      "Oregon",
+      "Alabama"
+    ],
+    "answer": "North Dakota State",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year was Carson Wentz drafted by the Eagles?",
+    "options": [
+      "2016",
+      "2017",
+      "2015",
+      "2018"
+    ],
+    "answer": "2016",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles QB was having an MVP season in 2017 before tearing his ACL?",
+    "options": [
+      "Carson Wentz",
+      "Nick Foles",
+      "Jalen Hurts",
+      "Sam Bradford"
+    ],
+    "answer": "Carson Wentz",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Michael Vick joined the Eagles in what year?",
+    "options": [
+      "2009",
+      "2010",
+      "2008",
+      "2011"
+    ],
+    "answer": "2009",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles RB had 1,646 total yards from scrimmage in 2007?",
+    "options": [
+      "Brian Westbrook",
+      "LeSean McCoy",
+      "Duce Staley",
+      "Correll Buckhalter"
+    ],
+    "answer": "Brian Westbrook",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player famously stopped on the 1-yard line to run out the clock vs Dallas in 2007?",
+    "options": [
+      "Brian Westbrook",
+      "LeSean McCoy",
+      "Donovan McNabb",
+      "DeSean Jackson"
+    ],
+    "answer": "Brian Westbrook",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles tight end had 116 receptions in 2018?",
+    "options": [
+      "Zach Ertz",
+      "Brent Celek",
+      "Dallas Goedert",
+      "Chad Lewis"
+    ],
+    "answer": "Zach Ertz",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles linebacker wore #54 and was nicknamed 'The Axe Man'?",
+    "options": [
+      "Jeremiah Trotter",
+      "Ike Reese",
+      "Carlos Emmons",
+      "Dhani Jones"
+    ],
+    "answer": "Jeremiah Trotter",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles defensive tackle tragically died in a 1992 car accident?",
+    "options": [
+      "Jerome Brown",
+      "Reggie White",
+      "Clyde Simmons",
+      "Mike Golic"
+    ],
+    "answer": "Jerome Brown",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What jersey number did Jerome Brown wear?",
+    "options": [
+      "99",
+      "90",
+      "93",
+      "97"
+    ],
+    "answer": "99",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What number did Brian Dawkins wear?",
+    "options": [
+      "20",
+      "21",
+      "24",
+      "22"
+    ],
+    "answer": "20",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the Eagles' center and anchor of the O-line from 2011-2023?",
+    "options": [
+      "Jason Kelce",
+      "Jamaal Jackson",
+      "Hank Fraley",
+      "Todd Herremans"
+    ],
+    "answer": "Jason Kelce",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jason Kelce's famous Super Bowl parade speech featured him wearing what?",
+    "options": [
+      "A Mummers costume",
+      "A clown outfit",
+      "A wrestling mask",
+      "An Eagles cape"
+    ],
+    "answer": "A Mummers costume",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did Jalen Hurts transfer from before going to Oklahoma?",
+    "options": [
+      "Alabama",
+      "Georgia",
+      "Ohio State",
+      "Clemson"
+    ],
+    "answer": "Alabama",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what round was Jalen Hurts drafted in 2020?",
+    "options": [
+      "2nd",
+      "1st",
+      "3rd",
+      "4th"
+    ],
+    "answer": "2nd",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What position does Lane Johnson play?",
+    "options": [
+      "Right tackle",
+      "Left tackle",
+      "Right guard",
+      "Center"
+    ],
+    "answer": "Right tackle",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The original 'Miracle at the Meadowlands' in 1978 was a fumble recovery by whom?",
+    "options": [
+      "Herman Edwards",
+      "Bill Bergey",
+      "Frank LeMaster",
+      "John Bunting"
+    ],
+    "answer": "Herman Edwards",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles DE recorded 21 sacks in 1987?",
+    "options": [
+      "Reggie White",
+      "Clyde Simmons",
+      "Greg Brown",
+      "Dennis Harrison"
+    ],
+    "answer": "Reggie White",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the walk-on whose story became the movie 'Invincible'?",
+    "options": [
+      "Vince Papale",
+      "Herm Edwards",
+      "Wilbert Montgomery",
+      "Keith Krepfle"
+    ],
+    "answer": "Vince Papale",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which actor played Vince Papale in the movie?",
+    "options": [
+      "Mark Wahlberg",
+      "Matt Damon",
+      "Bradley Cooper",
+      "Ben Affleck"
+    ],
+    "answer": "Mark Wahlberg",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What number did Donovan McNabb wear?",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "9"
+    ],
+    "answer": "5",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is the Eagles' all-time sack leader?",
+    "options": [
+      "Reggie White",
+      "Trent Cole",
+      "Clyde Simmons",
+      "Brandon Graham"
+    ],
+    "answer": "Reggie White",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles RB rushed for 1,607 yards in 2013?",
+    "options": [
+      "LeSean McCoy",
+      "Bryce Brown",
+      "Chris Polk",
+      "Darren Sproles"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles safety sadly suffered from CTE and passed away in 2006?",
+    "options": [
+      "Andre Waters",
+      "Wes Hopkins",
+      "Brian Dawkins",
+      "Roynell Young"
+    ],
+    "answer": "Andre Waters",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB threw 27 TDs and just 2 INTs in 2013?",
+    "options": [
+      "Nick Foles",
+      "Michael Vick",
+      "Matt Barkley",
+      "Carson Wentz"
+    ],
+    "answer": "Nick Foles",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Randall Cunningham's famous fog-game punt went how many yards?",
+    "options": [
+      "91",
+      "80",
+      "75",
+      "85"
+    ],
+    "answer": "91",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles DB had 34 career interceptions, second most in franchise history?",
+    "options": [
+      "Eric Allen",
+      "Troy Vincent",
+      "Bobby Taylor",
+      "Lito Sheppard"
+    ],
+    "answer": "Eric Allen",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Wilbert Montgomery rushed for 194 yards in the 1980 NFC Championship against whom?",
+    "options": [
+      "Dallas Cowboys",
+      "Tampa Bay Buccaneers",
+      "Minnesota Vikings",
+      "Los Angeles Rams"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Saquon Barkley's first season with the Eagles (2024) saw him rush for approximately how many yards?",
+    "options": [
+      "2,005",
+      "1,800",
+      "1,600",
+      "1,400"
+    ],
+    "answer": "2,005",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What number does Saquon Barkley wear with the Eagles?",
+    "options": [
+      "26",
+      "21",
+      "25",
+      "22"
+    ],
+    "answer": "26",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles TE was known as 'The Bodyguard' (2007-2016)?",
+    "options": [
+      "Brent Celek",
+      "L.J. Smith",
+      "Chad Lewis",
+      "Dallas Goedert"
+    ],
+    "answer": "Brent Celek",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Trent Cole recorded how many career sacks as an Eagle?",
+    "options": [
+      "85.5",
+      "75",
+      "90",
+      "70"
+    ],
+    "answer": "85.5",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Troy Vincent played corner for the Eagles from 1996 to which year?",
+    "options": [
+      "2003",
+      "2004",
+      "2002",
+      "2005"
+    ],
+    "answer": "2003",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles signed Michael Vick after he served time for what?",
+    "options": [
+      "Dog fighting",
+      "Tax evasion",
+      "Assault",
+      "Drug charges"
+    ],
+    "answer": "Dog fighting",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did DeSean Jackson attend?",
+    "options": [
+      "Cal (UC Berkeley)",
+      "USC",
+      "UCLA",
+      "Oregon"
+    ],
+    "answer": "Cal (UC Berkeley)",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jason Peters originally played what position in the NFL before becoming a left tackle?",
+    "options": [
+      "Tight end",
+      "Defensive end",
+      "Fullback",
+      "Right tackle"
+    ],
+    "answer": "Tight end",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jason Kelce played how many seasons with the Eagles?",
+    "options": [
+      "13",
+      "12",
+      "11",
+      "14"
+    ],
+    "answer": "13",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What round was Jason Kelce drafted in?",
+    "options": [
+      "6th",
+      "5th",
+      "4th",
+      "7th"
+    ],
+    "answer": "6th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR had 1,409 receiving yards in 2022?",
+    "options": [
+      "A.J. Brown",
+      "DeVonta Smith",
+      "DeSean Jackson",
+      "Jeremy Maclin"
+    ],
+    "answer": "A.J. Brown",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brian Westbrook wore what number?",
+    "options": [
+      "36",
+      "26",
+      "34",
+      "20"
+    ],
+    "answer": "36",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year were the Philadelphia Eagles founded?",
+    "options": [
+      "1933",
+      "1932",
+      "1935",
+      "1930"
+    ],
+    "answer": "1933",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' name was inspired by what?",
+    "options": [
+      "The Blue Eagle of the NRA (New Deal)",
+      "Benjamin Franklin",
+      "The bald eagle on the city seal",
+      "A local mascot"
+    ],
+    "answer": "The Blue Eagle of the NRA (New Deal)",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles-Steelers wartime merger team was called what?",
+    "options": [
+      "The Steagles",
+      "The Phil-Pitt Combine",
+      "The Eagles-Steelers",
+      "PA All-Stars"
+    ],
+    "answer": "The Steagles",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did the Steagles play?",
+    "options": [
+      "1943",
+      "1944",
+      "1942",
+      "1945"
+    ],
+    "answer": "1943",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What color are the Eagles' home jerseys?",
+    "options": [
+      "Midnight green",
+      "Kelly green",
+      "Forest green",
+      "Dark teal"
+    ],
+    "answer": "Midnight green",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When did the Eagles switch from kelly green to midnight green?",
+    "options": [
+      "1996",
+      "1994",
+      "1998",
+      "2000"
+    ],
+    "answer": "1996",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What stadium did the Eagles play in before Lincoln Financial Field?",
+    "options": [
+      "Veterans Stadium",
+      "Franklin Field",
+      "Shibe Park",
+      "Municipal Stadium"
+    ],
+    "answer": "Veterans Stadium",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what year did the Eagles move into Lincoln Financial Field?",
+    "options": [
+      "2003",
+      "2004",
+      "2002",
+      "2005"
+    ],
+    "answer": "2003",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is Lincoln Financial Field commonly called by fans?",
+    "options": [
+      "The Linc",
+      "LFF",
+      "Lincoln Field",
+      "The Link"
+    ],
+    "answer": "The Linc",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Before Veterans Stadium, what was the Eagles' home field?",
+    "options": [
+      "Franklin Field",
+      "Shibe Park",
+      "Baker Bowl",
+      "Municipal Stadium"
+    ],
+    "answer": "Franklin Field",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Franklin Field is on the campus of which university?",
+    "options": [
+      "University of Pennsylvania",
+      "Temple University",
+      "Villanova",
+      "Drexel"
+    ],
+    "answer": "University of Pennsylvania",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what year did Veterans Stadium open?",
+    "options": [
+      "1971",
+      "1970",
+      "1972",
+      "1969"
+    ],
+    "answer": "1971",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Veterans Stadium was demolished in what year?",
+    "options": [
+      "2004",
+      "2003",
+      "2005",
+      "2002"
+    ],
+    "answer": "2004",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the nickname of the courtroom inside Veterans Stadium?",
+    "options": [
+      "Eagles Court",
+      "The Vet Jail",
+      "Municipal Court",
+      "Section 700 Court"
+    ],
+    "answer": "Eagles Court",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many seats does Lincoln Financial Field hold?",
+    "options": [
+      "69,176",
+      "72,000",
+      "65,000",
+      "75,000"
+    ],
+    "answer": "69,176",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the name of the Eagles' practice facility?",
+    "options": [
+      "NovaCare Complex",
+      "The Linc Training Center",
+      "Eagles Practice Center",
+      "Lurie Athletic Center"
+    ],
+    "answer": "NovaCare Complex",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Veterans Stadium also hosted which MLB team?",
+    "options": [
+      "Philadelphia Phillies",
+      "Philadelphia Athletics",
+      "Both",
+      "None"
+    ],
+    "answer": "Philadelphia Phillies",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Eagles fans at the Vet were famous for throwing what?",
+    "options": [
+      "Batteries and snowballs",
+      "Beer bottles",
+      "Pizza",
+      "Pretzels"
+    ],
+    "answer": "Batteries and snowballs",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year did Eagles fans throw snowballs at Santa Claus?",
+    "options": [
+      "1968",
+      "1967",
+      "1969",
+      "1970"
+    ],
+    "answer": "1968",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The snowball-at-Santa incident happened at which stadium?",
+    "options": [
+      "Franklin Field",
+      "Veterans Stadium",
+      "Lincoln Financial Field",
+      "Shibe Park"
+    ],
+    "answer": "Franklin Field",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Shibe Park was also known as what?",
+    "options": [
+      "Connie Mack Stadium",
+      "Baker Bowl",
+      "Municipal Field",
+      "Phillies Park"
+    ],
+    "answer": "Connie Mack Stadium",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles coach compiled a 140-102-1 record?",
+    "options": [
+      "Andy Reid",
+      "Doug Pederson",
+      "Dick Vermeil",
+      "Buddy Ryan"
+    ],
+    "answer": "Andy Reid",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many consecutive NFC Championship Games did Andy Reid's Eagles reach (2001-2004)?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Eagles' head coach for Super Bowl LII?",
+    "options": [
+      "Doug Pederson",
+      "Andy Reid",
+      "Nick Sirianni",
+      "Chip Kelly"
+    ],
+    "answer": "Doug Pederson",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which coach was known for 'Buddy Ball' and aggressive defense?",
+    "options": [
+      "Buddy Ryan",
+      "Dick Vermeil",
+      "Marion Campbell",
+      "Rich Kotite"
+    ],
+    "answer": "Buddy Ryan",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles coach led the team to Super Bowl XV?",
+    "options": [
+      "Dick Vermeil",
+      "Buck Shaw",
+      "Jerry Williams",
+      "Nick Skorich"
+    ],
+    "answer": "Dick Vermeil",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Dick Vermeil resigned from the Eagles due to what?",
+    "options": [
+      "Burnout",
+      "Being fired",
+      "Taking another job",
+      "Retirement"
+    ],
+    "answer": "Burnout",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which coach ran a fast-paced offense from 2013-2015?",
+    "options": [
+      "Chip Kelly",
+      "Andy Reid",
+      "Doug Pederson",
+      "Pat Shurmur"
+    ],
+    "answer": "Chip Kelly",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Chip Kelly controversially traded which star RB?",
+    "options": [
+      "LeSean McCoy",
+      "Brian Westbrook",
+      "Duce Staley",
+      "Ryan Mathews"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who replaced Chip Kelly as head coach?",
+    "options": [
+      "Doug Pederson",
+      "Jim Schwartz",
+      "Pat Shurmur",
+      "Frank Reich"
+    ],
+    "answer": "Doug Pederson",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles head coach was hired in 2021?",
+    "options": [
+      "Nick Sirianni",
+      "Doug Pederson",
+      "Jonathan Gannon",
+      "Sean McDermott"
+    ],
+    "answer": "Nick Sirianni",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Buck Shaw coached the Eagles to which title?",
+    "options": [
+      "1960 NFL Championship",
+      "1948 NFL Championship",
+      "1949 NFL Championship",
+      "Super Bowl I"
+    ],
+    "answer": "1960 NFL Championship",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who coached the Eagles during their 1948-49 title runs?",
+    "options": [
+      "Earle 'Greasy' Neale",
+      "Buck Shaw",
+      "Lud Wray",
+      "Bert Bell"
+    ],
+    "answer": "Earle 'Greasy' Neale",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Eagles' defensive coordinator during Super Bowl LII?",
+    "options": [
+      "Jim Schwartz",
+      "Jonathan Gannon",
+      "Juan Castillo",
+      "Billy Davis"
+    ],
+    "answer": "Jim Schwartz",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Andy Reid left the Eagles after 2012 to coach which team?",
+    "options": [
+      "Kansas City Chiefs",
+      "Arizona Cardinals",
+      "San Diego Chargers",
+      "San Francisco 49ers"
+    ],
+    "answer": "Kansas City Chiefs",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which former Eagles OC became head coach of the Colts?",
+    "options": [
+      "Frank Reich",
+      "Pat Shurmur",
+      "John DeFilippo",
+      "Shane Steichen"
+    ],
+    "answer": "Frank Reich",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Shane Steichen left the Eagles to become head coach where?",
+    "options": [
+      "Indianapolis Colts",
+      "Jacksonville Jaguars",
+      "Las Vegas Raiders",
+      "Tennessee Titans"
+    ],
+    "answer": "Indianapolis Colts",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Buddy Ryan coached the Eagles from 1986 to what year?",
+    "options": [
+      "1990",
+      "1991",
+      "1989",
+      "1992"
+    ],
+    "answer": "1990",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles coach was famous for crying at press conferences?",
+    "options": [
+      "Dick Vermeil",
+      "Doug Pederson",
+      "Andy Reid",
+      "Nick Sirianni"
+    ],
+    "answer": "Dick Vermeil",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is the winningest coach in Eagles history?",
+    "options": [
+      "Andy Reid",
+      "Greasy Neale",
+      "Doug Pederson",
+      "Buck Shaw"
+    ],
+    "answer": "Andy Reid",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Nick Sirianni led the Eagles to the Super Bowl in which season?",
+    "options": [
+      "2022",
+      "2023",
+      "2021",
+      "2024"
+    ],
+    "answer": "2022",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jeffrey Lurie purchased the Eagles in what year?",
+    "options": [
+      "1994",
+      "1996",
+      "1992",
+      "1998"
+    ],
+    "answer": "1994",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' fight song is called what?",
+    "options": [
+      "Fly Eagles Fly",
+      "Soar Eagles Soar",
+      "Eagles Fight Song",
+      "Wings of Victory"
+    ],
+    "answer": "Fly Eagles Fly",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the Eagles' official team colors?",
+    "options": [
+      "Midnight green, silver, black, white",
+      "Kelly green, silver, white",
+      "Green, gold, white",
+      "Midnight green, gold, silver"
+    ],
+    "answer": "Midnight green, silver, black, white",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what division do the Eagles play?",
+    "options": [
+      "NFC East",
+      "NFC South",
+      "AFC East",
+      "NFC North"
+    ],
+    "answer": "NFC East",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which team is NOT in the Eagles' division?",
+    "options": [
+      "Carolina Panthers",
+      "Dallas Cowboys",
+      "New York Giants",
+      "Washington Commanders"
+    ],
+    "answer": "Carolina Panthers",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles number was retired for Reggie White?",
+    "options": [
+      "92",
+      "99",
+      "91",
+      "97"
+    ],
+    "answer": "92",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles number was retired for Jerome Brown?",
+    "options": [
+      "99",
+      "92",
+      "90",
+      "97"
+    ],
+    "answer": "99",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles number was retired for Brian Dawkins?",
+    "options": [
+      "20",
+      "24",
+      "21",
+      "22"
+    ],
+    "answer": "20",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles number was retired for Chuck Bednarik?",
+    "options": [
+      "60",
+      "70",
+      "54",
+      "40"
+    ],
+    "answer": "60",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles number was retired for Steve Van Buren?",
+    "options": [
+      "15",
+      "20",
+      "10",
+      "25"
+    ],
+    "answer": "15",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 'Body Bag Game' in 1990 saw the Eagles injure how many Washington players?",
+    "options": [
+      "9",
+      "7",
+      "11",
+      "5"
+    ],
+    "answer": "9",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles coach was in charge during the Body Bag Game?",
+    "options": [
+      "Buddy Ryan",
+      "Rich Kotite",
+      "Dick Vermeil",
+      "Andy Reid"
+    ],
+    "answer": "Buddy Ryan",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the Eagles' record in the 2017 regular season?",
+    "options": [
+      "13-3",
+      "14-2",
+      "12-4",
+      "11-5"
+    ],
+    "answer": "13-3",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the Eagles' record in the 2022 regular season?",
+    "options": [
+      "14-3",
+      "13-4",
+      "14-2",
+      "12-5"
+    ],
+    "answer": "14-3",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who did the Eagles select with the #1 pick in 1949?",
+    "options": [
+      "Chuck Bednarik",
+      "Steve Van Buren",
+      "Pete Pihos",
+      "Tommy Thompson"
+    ],
+    "answer": "Chuck Bednarik",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The famous '4th and 26' in the 2003 playoffs was against which team?",
+    "options": [
+      "Green Bay Packers",
+      "St. Louis Rams",
+      "Tampa Bay Buccaneers",
+      "Carolina Panthers"
+    ],
+    "answer": "Green Bay Packers",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who caught the '4th and 26' pass?",
+    "options": [
+      "Freddie Mitchell",
+      "Todd Pinkston",
+      "James Thrash",
+      "Greg Lewis"
+    ],
+    "answer": "Freddie Mitchell",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles lost three straight NFC Championship Games (2001-2003) before winning in which year?",
+    "options": [
+      "2004",
+      "2005",
+      "2003",
+      "2006"
+    ],
+    "answer": "2004",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the 2001 NFC Championship, which team beat the Eagles?",
+    "options": [
+      "St. Louis Rams",
+      "Tampa Bay Buccaneers",
+      "Green Bay Packers",
+      "Carolina Panthers"
+    ],
+    "answer": "St. Louis Rams",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2002 NFC Championship, which team beat the Eagles?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "St. Louis Rams",
+      "Green Bay Packers",
+      "Atlanta Falcons"
+    ],
+    "answer": "Tampa Bay Buccaneers",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2003 NFC Championship, which team beat the Eagles?",
+    "options": [
+      "Carolina Panthers",
+      "Tampa Bay Buccaneers",
+      "New England Patriots",
+      "St. Louis Rams"
+    ],
+    "answer": "Carolina Panthers",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many points did the Eagles trail before the Miracle at the New Meadowlands comeback?",
+    "options": [
+      "21",
+      "17",
+      "24",
+      "14"
+    ],
+    "answer": "21",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB started the 2017 playoffs after Wentz's injury?",
+    "options": [
+      "Nick Foles",
+      "Nate Sudfeld",
+      "Case Keenum",
+      "Chase Daniel"
+    ],
+    "answer": "Nick Foles",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The 2017 Eagles' underdog tagline was what?",
+    "options": [
+      "Underdogs",
+      "No one likes us, we don't care",
+      "Philly Special",
+      "The Dream Team"
+    ],
+    "answer": "Underdogs",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who coined 'Dream Team' for the 2011 Eagles?",
+    "options": [
+      "Vince Young",
+      "Michael Vick",
+      "Andy Reid",
+      "DeSean Jackson"
+    ],
+    "answer": "Vince Young",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 2011 'Dream Team' Eagles finished with what record?",
+    "options": [
+      "8-8",
+      "10-6",
+      "7-9",
+      "9-7"
+    ],
+    "answer": "8-8",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Philadelphia Eagles mascot is named what?",
+    "options": [
+      "Swoop",
+      "Screech",
+      "Talon",
+      "Liberty"
+    ],
+    "answer": "Swoop",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Before NovaCare Complex, the Eagles trained at which university for decades?",
+    "options": [
+      "Lehigh University",
+      "West Chester University",
+      "Villanova",
+      "Temple"
+    ],
+    "answer": "Lehigh University",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Leonard Tose nearly moved the Eagles to which city?",
+    "options": [
+      "Phoenix",
+      "Jacksonville",
+      "Memphis",
+      "Indianapolis"
+    ],
+    "answer": "Phoenix",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles had a 9-game winning streak to start the 2004 season. True or false?",
+    "options": [
+      "True",
+      "False",
+      "7 straight",
+      "11 straight"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 2022, the Eagles started with how many consecutive wins?",
+    "options": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "answer": "8",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Double Doink playoff miss was by which Bears kicker?",
+    "options": [
+      "Cody Parkey",
+      "Robbie Gould",
+      "Eddy Pineiro",
+      "Cairo Santos"
+    ],
+    "answer": "Cody Parkey",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles acquired A.J. Brown via trade from which team?",
+    "options": [
+      "Tennessee Titans",
+      "Baltimore Ravens",
+      "Arizona Cardinals",
+      "Houston Texans"
+    ],
+    "answer": "Tennessee Titans",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the NFC Championship vs Vikings in January 2018, what was the final score?",
+    "options": [
+      "38-7",
+      "45-7",
+      "31-7",
+      "38-14"
+    ],
+    "answer": "38-7",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which team beat the Eagles in the 2008 NFC Championship?",
+    "options": [
+      "Arizona Cardinals",
+      "New York Giants",
+      "Carolina Panthers",
+      "Tampa Bay Buccaneers"
+    ],
+    "answer": "Arizona Cardinals",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which former Eagles coach later won a Super Bowl with the Chiefs?",
+    "options": [
+      "Andy Reid",
+      "Doug Pederson",
+      "Dick Vermeil",
+      "Buddy Ryan"
+    ],
+    "answer": "Andy Reid",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Eagles selected Jalen Hurts despite already having which starting QB?",
+    "options": [
+      "Carson Wentz",
+      "Nick Foles",
+      "Sam Bradford",
+      "Josh McCown"
+    ],
+    "answer": "Carson Wentz",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the famous chant Eagles fans spell out?",
+    "options": [
+      "E-A-G-L-E-S Eagles!",
+      "Go Birds!",
+      "Fly Eagles Fly!",
+      "Green Machine!"
+    ],
+    "answer": "E-A-G-L-E-S Eagles!",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Eagles moved to kelly green throwback uniforms starting in what year?",
+    "options": [
+      "2023",
+      "2022",
+      "2021",
+      "2024"
+    ],
+    "answer": "2023",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Howie Roseman became general manager in what year?",
+    "options": [
+      "2010",
+      "2012",
+      "2008",
+      "2014"
+    ],
+    "answer": "2010",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles won the 1948 NFL Championship by what score?",
+    "options": [
+      "7-0",
+      "14-0",
+      "21-0",
+      "10-7"
+    ],
+    "answer": "7-0",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 1948 Championship was played in what weather?",
+    "options": [
+      "A blizzard",
+      "Extreme heat",
+      "Heavy rain",
+      "Perfect conditions"
+    ],
+    "answer": "A blizzard",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player led the NFL in rushing in 1945 and 1947?",
+    "options": [
+      "Steve Van Buren",
+      "Tommy Thompson",
+      "Jack Ferrante",
+      "Bosh Pritchard"
+    ],
+    "answer": "Steve Van Buren",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles RB had 2,146 all-purpose yards in 2006?",
+    "options": [
+      "Brian Westbrook",
+      "LeSean McCoy",
+      "Duce Staley",
+      "Correll Buckhalter"
+    ],
+    "answer": "Brian Westbrook",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Nick Foles tied the NFL record for most TD passes in a game with whom?",
+    "options": [
+      "Peyton Manning",
+      "Drew Brees",
+      "Tom Brady",
+      "Joe Kapp"
+    ],
+    "answer": "Peyton Manning",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many TDs did Terrell Owens score in his lone full Eagles season?",
+    "options": [
+      "14",
+      "12",
+      "10",
+      "16"
+    ],
+    "answer": "14",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In what round was Donovan McNabb drafted?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Darren Sproles joined the Eagles in what year?",
+    "options": [
+      "2014",
+      "2015",
+      "2013",
+      "2016"
+    ],
+    "answer": "2014",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles DB had a pick-six in the 2022 NFC Championship?",
+    "options": [
+      "James Bradberry",
+      "Darius Slay",
+      "Chauncey Gardner-Johnson",
+      "Marcus Epps"
+    ],
+    "answer": "James Bradberry",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Against which team did Carson Wentz tear his ACL in 2017?",
+    "options": [
+      "Los Angeles Rams",
+      "Dallas Cowboys",
+      "New York Giants",
+      "Washington"
+    ],
+    "answer": "Los Angeles Rams",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB threw for 464 yards on Thanksgiving 2014 vs Dallas?",
+    "options": [
+      "Mark Sanchez",
+      "Nick Foles",
+      "Michael Vick",
+      "Sam Bradford"
+    ],
+    "answer": "Mark Sanchez",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR wore #81 and made the Pro Bowl in the 1980s?",
+    "options": [
+      "Mike Quick",
+      "Harold Carmichael",
+      "Kenny Jackson",
+      "Cris Carter"
+    ],
+    "answer": "Mike Quick",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cris Carter began his NFL career with which team?",
+    "options": [
+      "Philadelphia Eagles",
+      "Minnesota Vikings",
+      "Ohio State",
+      "Miami Dolphins"
+    ],
+    "answer": "Philadelphia Eagles",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Clyde Simmons set the Eagles single-season sack record with how many in 1992?",
+    "options": [
+      "19",
+      "17",
+      "21",
+      "15"
+    ],
+    "answer": "19",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Harold Carmichael held the record for most consecutive games with a reception at how many?",
+    "options": [
+      "127",
+      "100",
+      "150",
+      "110"
+    ],
+    "answer": "127",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "David Akers made how many FGs in 2004, setting an Eagles record?",
+    "options": [
+      "27",
+      "30",
+      "25",
+      "22"
+    ],
+    "answer": "27",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Marion Campbell coached the Eagles during which years?",
+    "options": [
+      "1983-1985",
+      "1980-1982",
+      "1985-1987",
+      "1978-1980"
+    ],
+    "answer": "1983-1985",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Rich Kotite coached the Eagles from 1991 to what year?",
+    "options": [
+      "1994",
+      "1993",
+      "1995",
+      "1992"
+    ],
+    "answer": "1994",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Doug Pederson's approximate record with the Eagles was what?",
+    "options": [
+      "42-37-1",
+      "50-30",
+      "38-40",
+      "45-35"
+    ],
+    "answer": "42-37-1",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Greasy Neale's Eagles went what record in the 1949 regular season?",
+    "options": [
+      "11-1",
+      "12-0",
+      "10-2",
+      "9-3"
+    ],
+    "answer": "11-1",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How much did Jeffrey Lurie pay for the Eagles in 1994?",
+    "options": [
+      "$185 million",
+      "$250 million",
+      "$150 million",
+      "$300 million"
+    ],
+    "answer": "$185 million",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Norman Braman owned the Eagles during which decade?",
+    "options": [
+      "1980s",
+      "1970s",
+      "1990s",
+      "2000s"
+    ],
+    "answer": "1980s",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The NovaCare Complex is located in which Philadelphia area?",
+    "options": [
+      "South Philadelphia",
+      "North Philadelphia",
+      "Center City",
+      "West Philadelphia"
+    ],
+    "answer": "South Philadelphia",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What type of design was Veterans Stadium?",
+    "options": [
+      "Multi-purpose cookie-cutter",
+      "Retractable roof dome",
+      "Open-air horseshoe",
+      "Enclosed dome"
+    ],
+    "answer": "Multi-purpose cookie-cutter",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' first-ever game in 1933 was at which stadium?",
+    "options": [
+      "Baker Bowl",
+      "Shibe Park",
+      "Franklin Field",
+      "Municipal Stadium"
+    ],
+    "answer": "Baker Bowl",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles scrambling QB had a famous 95-yard TD run in 1987?",
+    "options": [
+      "Randall Cunningham",
+      "Ron Jaworski",
+      "Donovan McNabb",
+      "Michael Vick"
+    ],
+    "answer": "Randall Cunningham",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Randall Cunningham was NFL MVP runner-up in which year?",
+    "options": [
+      "1990",
+      "1988",
+      "1992",
+      "1998"
+    ],
+    "answer": "1990",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Miracle at the New Meadowlands (2010) ended with what final score?",
+    "options": [
+      "38-31",
+      "35-31",
+      "38-28",
+      "42-31"
+    ],
+    "answer": "38-31",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bert Bell, the Eagles' first owner, later became what?",
+    "options": [
+      "NFL Commissioner",
+      "US Senator",
+      "Team broadcaster",
+      "College coach"
+    ],
+    "answer": "NFL Commissioner",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Swoop the Eagles mascot debuted in what year?",
+    "options": [
+      "1996",
+      "1994",
+      "1998",
+      "2000"
+    ],
+    "answer": "1996",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many Hall of Famers have played for the Eagles (as of 2025)?",
+    "options": [
+      "13",
+      "10",
+      "8",
+      "15"
+    ],
+    "answer": "13",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles-Cowboys rivalry began in what year?",
+    "options": [
+      "1960",
+      "1967",
+      "1950",
+      "1970"
+    ],
+    "answer": "1960",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles traded with the Browns to get the #2 pick in 2016 to draft whom?",
+    "options": [
+      "Carson Wentz",
+      "Jalen Hurts",
+      "Sam Bradford",
+      "DeMarco Murray"
+    ],
+    "answer": "Carson Wentz",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Pete Pihos was inducted into the Pro Football Hall of Fame in what year?",
+    "options": [
+      "1970",
+      "1969",
+      "1971",
+      "1968"
+    ],
+    "answer": "1970",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Tommy McDonald played WR for the Eagles and was inducted into the HOF in what year?",
+    "options": [
+      "1998",
+      "1990",
+      "2000",
+      "1985"
+    ],
+    "answer": "1998",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Donovan McNabb threw for how many yards in 2004?",
+    "options": [
+      "3,875",
+      "4,039",
+      "3,500",
+      "4,200"
+    ],
+    "answer": "3,875",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles OL was a 6-time Pro Bowler and key to their 2017 Super Bowl run?",
+    "options": [
+      "Jason Kelce",
+      "Lane Johnson",
+      "Brandon Brooks",
+      "Jason Peters"
+    ],
+    "answer": "Jason Peters",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brandon Brooks played which position for the Eagles?",
+    "options": [
+      "Right guard",
+      "Left guard",
+      "Center",
+      "Right tackle"
+    ],
+    "answer": "Right guard",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles CB was a 2-time Pro Bowler and wore #2 in the 2020s?",
+    "options": [
+      "Darius Slay",
+      "James Bradberry",
+      "Steven Nelson",
+      "Avonte Maddox"
+    ],
+    "answer": "Darius Slay",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Darius Slay came to the Eagles via trade from which team?",
+    "options": [
+      "Detroit Lions",
+      "Arizona Cardinals",
+      "Jacksonville Jaguars",
+      "Dallas Cowboys"
+    ],
+    "answer": "Detroit Lions",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles LB wore #55 and was a key player in the 2017 Super Bowl season?",
+    "options": [
+      "Brandon Graham",
+      "Nigel Bradham",
+      "Mychal Kendricks",
+      "Jordan Hicks"
+    ],
+    "answer": "Brandon Graham",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Dallas Goedert plays which position for the Eagles?",
+    "options": [
+      "Tight end",
+      "Wide receiver",
+      "Fullback",
+      "Running back"
+    ],
+    "answer": "Tight end",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did A.J. Brown attend?",
+    "options": [
+      "Ole Miss",
+      "Alabama",
+      "Georgia",
+      "Clemson"
+    ],
+    "answer": "Ole Miss",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player was the 2022 NFL rushing leader?",
+    "options": [
+      "No Eagle led the NFL in rushing in 2022",
+      "Miles Sanders",
+      "Jalen Hurts",
+      "Boston Scott"
+    ],
+    "answer": "No Eagle led the NFL in rushing in 2022",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Miles Sanders rushed for how many yards in 2022?",
+    "options": [
+      "1,269",
+      "1,100",
+      "1,400",
+      "1,000"
+    ],
+    "answer": "1,269",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player had the iconic Jalen Hurts 'tush push' QB sneak?",
+    "options": [
+      "Jalen Hurts",
+      "Nick Foles",
+      "Carson Wentz",
+      "Donovan McNabb"
+    ],
+    "answer": "Jalen Hurts",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The 'tush push' QB sneak became famous during which season?",
+    "options": [
+      "2022",
+      "2023",
+      "2021",
+      "2024"
+    ],
+    "answer": "2022",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player wore #91 and was a key defensive end in the Super Bowl LII era?",
+    "options": [
+      "Fletcher Cox",
+      "Brandon Graham",
+      "Vinny Curry",
+      "Chris Long"
+    ],
+    "answer": "Fletcher Cox",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Chris Long, who played for the Eagles in 2017-2018, is the son of which NFL legend?",
+    "options": [
+      "Howie Long",
+      "Deion Sanders",
+      "Joe Montana",
+      "Jim Brown"
+    ],
+    "answer": "Howie Long",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles WR had a famous one-handed TD catch in the back of the end zone vs Dallas in 2017?",
+    "options": [
+      "Alshon Jeffery",
+      "Nelson Agholor",
+      "Torrey Smith",
+      "Mack Hollins"
+    ],
+    "answer": "Alshon Jeffery",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "LeGarrette Blount rushed for how many TDs in the 2017 regular season with the Eagles?",
+    "options": [
+      "18",
+      "14",
+      "11",
+      "15"
+    ],
+    "answer": "18",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Corey Clement had a key TD reception in Super Bowl LII. What position did he play?",
+    "options": [
+      "Running back",
+      "Wide receiver",
+      "Tight end",
+      "Fullback"
+    ],
+    "answer": "Running back",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player wore #62 and was named to the NFL's All-Decade Team for the 2010s?",
+    "options": [
+      "Jason Kelce",
+      "Evan Mathis",
+      "Todd Herremans",
+      "Stefen Wisniewski"
+    ],
+    "answer": "Jason Kelce",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Haason Reddick joined the Eagles in 2022 from which team?",
+    "options": [
+      "Carolina Panthers",
+      "Arizona Cardinals",
+      "Temple",
+      "New York Jets"
+    ],
+    "answer": "Carolina Panthers",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR caught the game-sealing TD from Foles vs the Vikings in the 2017 NFC Championship?",
+    "options": [
+      "Torrey Smith",
+      "Alshon Jeffery",
+      "Nelson Agholor",
+      "Zach Ertz"
+    ],
+    "answer": "Torrey Smith",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What year did the Eagles first appear on Monday Night Football?",
+    "options": [
+      "1970",
+      "1972",
+      "1971",
+      "1975"
+    ],
+    "answer": "1970",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2024 season, which Eagles WR had the most receiving yards?",
+    "options": [
+      "A.J. Brown",
+      "DeVonta Smith",
+      "Dallas Goedert",
+      "Britain Covey"
+    ],
+    "answer": "A.J. Brown",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles coach had the nickname 'Big Red'?",
+    "options": [
+      "Andy Reid",
+      "Buddy Ryan",
+      "Dick Vermeil",
+      "Rich Kotite"
+    ],
+    "answer": "Andy Reid",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jonathan Gannon served as Eagles defensive coordinator before becoming head coach of which team?",
+    "options": [
+      "Arizona Cardinals",
+      "Indianapolis Colts",
+      "Las Vegas Raiders",
+      "Carolina Panthers"
+    ],
+    "answer": "Arizona Cardinals",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' 1991 'Gang Green' defense was led by which player?",
+    "options": [
+      "Reggie White",
+      "Jerome Brown",
+      "Seth Joyner",
+      "Clyde Simmons"
+    ],
+    "answer": "Reggie White",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player holds the franchise record for longest fumble return?",
+    "options": [
+      "Joe Lavender (96 yards)",
+      "Brian Dawkins",
+      "Eric Allen",
+      "Herman Edwards"
+    ],
+    "answer": "Joe Lavender (96 yards)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles set an NFL record by scoring how many points in the second half of a 2010 game vs Washington?",
+    "options": [
+      "28",
+      "35",
+      "24",
+      "31"
+    ],
+    "answer": "28",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which stadium hosted the Eagles' 1960 NFL Championship victory?",
+    "options": [
+      "Franklin Field",
+      "Veterans Stadium",
+      "Shibe Park",
+      "Municipal Stadium"
+    ],
+    "answer": "Franklin Field",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was unique about the Eagles' 1960 Championship Game opponent?",
+    "options": [
+      "It was Vince Lombardi's Packers",
+      "It was the first televised title game",
+      "Both",
+      "Neither"
+    ],
+    "answer": "It was Vince Lombardi's Packers",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB led the NFL in passer rating in 2013?",
+    "options": [
+      "Nick Foles",
+      "Peyton Manning",
+      "Drew Brees",
+      "Aaron Rodgers"
+    ],
+    "answer": "Nick Foles",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Nelson Agholor was drafted by the Eagles in what round in 2015?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR returned a punt 84 yards for a TD in the 2010 Miracle game?",
+    "options": [
+      "DeSean Jackson",
+      "Jeremy Maclin",
+      "Jason Avant",
+      "Riley Cooper"
+    ],
+    "answer": "DeSean Jackson",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What jersey number did Terrell Owens wear with the Eagles?",
+    "options": [
+      "81",
+      "84",
+      "80",
+      "85"
+    ],
+    "answer": "81",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player caught the first TD in franchise history?",
+    "options": [
+      "Swede Hanson",
+      "Red Kirkman",
+      "Joe Carter",
+      "Guy Turnbow"
+    ],
+    "answer": "Swede Hanson",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Donovan McNabb's worst performance came in which Super Bowl where he reportedly threw up on the field?",
+    "options": [
+      "Super Bowl XXXIX",
+      "Super Bowl LII",
+      "Super Bowl XV",
+      "He never played in a Super Bowl"
+    ],
+    "answer": "Super Bowl XXXIX",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles RB had 205 rushing yards against the Cowboys in December 2013?",
+    "options": [
+      "LeSean McCoy",
+      "Bryce Brown",
+      "Chris Polk",
+      "Darren Sproles"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "LeSean McCoy set an Eagles single-game rushing record with how many yards in that 2013 game?",
+    "options": [
+      "217",
+      "205",
+      "190",
+      "225"
+    ],
+    "answer": "217",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player wore #17 and was a WR/KR known for his speed?",
+    "options": [
+      "Harold Jackson",
+      "DeSean Jackson",
+      "Alshon Jeffery",
+      "Nelson Agholor"
+    ],
+    "answer": "Harold Jackson",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles LB was known for his fierce play and wore #53?",
+    "options": [
+      "Hugh Douglas",
+      "William Thomas",
+      "Byron Evans",
+      "Seth Joyner"
+    ],
+    "answer": "Hugh Douglas",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Hugh Douglas played DE for the Eagles from 1998 to what year?",
+    "options": [
+      "2002",
+      "2003",
+      "2001",
+      "2004"
+    ],
+    "answer": "2002",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles DB intercepted 6 passes in 1993?",
+    "options": [
+      "Eric Allen",
+      "Troy Vincent",
+      "Otis Smith",
+      "Mark McMillian"
+    ],
+    "answer": "Eric Allen",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bobby Taylor was a starting cornerback for the Eagles during which era?",
+    "options": [
+      "Late 1990s-early 2000s",
+      "1980s",
+      "2010s",
+      "1970s"
+    ],
+    "answer": "Late 1990s-early 2000s",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Sheldon Brown's famous hit on Reggie Bush in the 2006 playoffs is one of the hardest hits in NFL history. In what round was that game?",
+    "options": [
+      "Divisional Round",
+      "Wild Card",
+      "NFC Championship",
+      "Regular season"
+    ],
+    "answer": "Divisional Round",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles kicker missed a field goal in the 2003 NFC Championship, contributing to the loss?",
+    "options": [
+      "David Akers",
+      "David Akers didn't miss - the Eagles lost on the field",
+      "Paul McFadden",
+      "Roger Ruzek"
+    ],
+    "answer": "David Akers",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jon Dorenbos, the Eagles' beloved long snapper, was also known for what talent?",
+    "options": [
+      "Magic tricks",
+      "Singing",
+      "Stand-up comedy",
+      "Painting"
+    ],
+    "answer": "Magic tricks",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jon Dorenbos appeared on which TV show?",
+    "options": [
+      "America's Got Talent",
+      "The Amazing Race",
+      "Survivor",
+      "Dancing with the Stars"
+    ],
+    "answer": "America's Got Talent",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles QB started the team's 2009 Wild Card playoff win vs Dallas?",
+    "options": [
+      "Donovan McNabb",
+      "Michael Vick",
+      "Jeff Garcia",
+      "Kevin Kolb"
+    ],
+    "answer": "Donovan McNabb",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jeff Garcia led the Eagles to the 2006 playoffs as a replacement for which injured QB?",
+    "options": [
+      "Donovan McNabb",
+      "Michael Vick",
+      "A.J. Feeley",
+      "Koy Detmer"
+    ],
+    "answer": "Donovan McNabb",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player was the 2017 Walter Payton Man of the Year?",
+    "options": [
+      "Chris Long",
+      "Malcolm Jenkins",
+      "Carson Wentz",
+      "Jason Kelce"
+    ],
+    "answer": "Chris Long",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Malcolm Jenkins played safety for the Eagles from 2014 to what year?",
+    "options": [
+      "2019",
+      "2020",
+      "2018",
+      "2021"
+    ],
+    "answer": "2019",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles DE had 13 sacks in the 2021 season?",
+    "options": [
+      "Josh Sweat",
+      "Derek Barnett",
+      "Brandon Graham",
+      "Javon Hargrave"
+    ],
+    "answer": "Josh Sweat",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "DeVonta Smith won the Heisman Trophy in what year?",
+    "options": [
+      "2020",
+      "2019",
+      "2021",
+      "2018"
+    ],
+    "answer": "2020",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles RB scored 4 TDs in a 2014 game?",
+    "options": [
+      "LeSean McCoy",
+      "Darren Sproles",
+      "Chris Polk",
+      "Bryce Brown"
+    ],
+    "answer": "LeSean McCoy",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Sam Bradford was traded to the Eagles in 2015 from which team?",
+    "options": [
+      "St. Louis Rams",
+      "Minnesota Vikings",
+      "Arizona Cardinals",
+      "Cleveland Browns"
+    ],
+    "answer": "St. Louis Rams",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Sam Bradford set the NFL single-season completion percentage record in 2016 at what percentage?",
+    "options": [
+      "71.6%",
+      "69.8%",
+      "73.2%",
+      "68.5%"
+    ],
+    "answer": "71.6%",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR caught a controversial 'completed catch' TD in the 2017 playoffs vs Atlanta?",
+    "options": [
+      "Alshon Jeffery",
+      "Torrey Smith",
+      "Nelson Agholor",
+      "Zach Ertz"
+    ],
+    "answer": "Torrey Smith",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jordan Mailata, the Eagles' left tackle, came from what sport?",
+    "options": [
+      "Rugby league",
+      "Soccer",
+      "Australian rules football",
+      "Cricket"
+    ],
+    "answer": "Rugby league",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jordan Mailata is from which country?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "Samoa",
+      "Fiji"
+    ],
+    "answer": "Australia",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What college did Fletcher Cox attend?",
+    "options": [
+      "Mississippi State",
+      "Alabama",
+      "LSU",
+      "Ole Miss"
+    ],
+    "answer": "Mississippi State",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Fletcher Cox was drafted in what round in 2012?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' 1980 NFC Championship victory over Dallas is remembered for whose 42-yard TD run?",
+    "options": [
+      "Wilbert Montgomery",
+      "Billy Campfield",
+      "Leroy Harris",
+      "Perry Harrington"
+    ],
+    "answer": "Wilbert Montgomery",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many career passing TDs did Donovan McNabb throw as an Eagle?",
+    "options": [
+      "216",
+      "180",
+      "250",
+      "200"
+    ],
+    "answer": "216",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR had a key 41-yard reception in Super Bowl LII?",
+    "options": [
+      "Alshon Jeffery",
+      "Nelson Agholor",
+      "Torrey Smith",
+      "Mack Hollins"
+    ],
+    "answer": "Alshon Jeffery",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jay Ajayi was acquired mid-season in 2017 from which team?",
+    "options": [
+      "Miami Dolphins",
+      "Tennessee Titans",
+      "Jacksonville Jaguars",
+      "Buffalo Bills"
+    ],
+    "answer": "Miami Dolphins",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the trade cost for Jay Ajayi in 2017?",
+    "options": [
+      "A 4th-round pick",
+      "A 3rd-round pick",
+      "A 5th-round pick",
+      "A 2nd-round pick"
+    ],
+    "answer": "A 4th-round pick",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player wore green-tinted visor and was a fearsome hitter at safety?",
+    "options": [
+      "Brian Dawkins",
+      "Andre Waters",
+      "Wes Hopkins",
+      "Michael Lewis"
+    ],
+    "answer": "Brian Dawkins",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was Brian Dawkins' famous pre-game entrance routine?",
+    "options": [
+      "He'd sprint out of the tunnel in a frenzy",
+      "He'd meditate on the field",
+      "He'd do backflips",
+      "He'd lead a prayer circle"
+    ],
+    "answer": "He'd sprint out of the tunnel in a frenzy",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which undrafted Eagles WR caught a game-winning TD from McNabb vs the Packers in 2003?",
+    "options": [
+      "Freddie Mitchell",
+      "James Thrash",
+      "Todd Pinkston",
+      "Greg Lewis"
+    ],
+    "answer": "Freddie Mitchell",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Freddie Mitchell's nickname was what?",
+    "options": [
+      "FredEx",
+      "The Mailman",
+      "Special Delivery",
+      "Air Mitchell"
+    ],
+    "answer": "FredEx",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player was a 7-time Pro Bowl selection at tackle in the 2010s?",
+    "options": [
+      "Jason Peters",
+      "Lane Johnson",
+      "Tra Thomas",
+      "Jon Runyan"
+    ],
+    "answer": "Jason Peters",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Tra Thomas played left tackle for the Eagles from 1998 to what year?",
+    "options": [
+      "2008",
+      "2007",
+      "2009",
+      "2006"
+    ],
+    "answer": "2008",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jon Runyan played right tackle for the Eagles from 2000 to what year?",
+    "options": [
+      "2008",
+      "2007",
+      "2009",
+      "2006"
+    ],
+    "answer": "2008",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB was nicknamed 'The Ultimate Weapon' for his dual-threat ability?",
+    "options": [
+      "Randall Cunningham",
+      "Michael Vick",
+      "Jalen Hurts",
+      "Donovan McNabb"
+    ],
+    "answer": "Randall Cunningham",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Randall Cunningham punted, passed, and even played which other role in emergencies?",
+    "options": [
+      "Punter and emergency QB",
+      "Holder",
+      "Kick returner",
+      "Safety"
+    ],
+    "answer": "Punter and emergency QB",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did Randall Cunningham's Eagles career end?",
+    "options": [
+      "1995",
+      "1996",
+      "1993",
+      "1997"
+    ],
+    "answer": "1995",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ron Jaworski's nickname was what?",
+    "options": [
+      "Jaws",
+      "The Polish Rifle",
+      "The General",
+      "Big Ron"
+    ],
+    "answer": "Jaws",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Ron Jaworski was the Eagles' starting QB from 1977 to what year?",
+    "options": [
+      "1986",
+      "1985",
+      "1984",
+      "1987"
+    ],
+    "answer": "1986",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles TE caught 2 TDs in the 2004 NFC Championship win vs Atlanta?",
+    "options": [
+      "Chad Lewis",
+      "L.J. Smith",
+      "Jeff Thomason",
+      "Luther Broughton"
+    ],
+    "answer": "Chad Lewis",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Chad Lewis injured his foot in the NFC Championship, causing him to miss the Super Bowl. What was his position?",
+    "options": [
+      "Tight end",
+      "Wide receiver",
+      "Running back",
+      "Fullback"
+    ],
+    "answer": "Tight end",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player had a 102-yard kickoff return TD vs Dallas in 2014?",
+    "options": [
+      "Darren Sproles",
+      "Josh Huff",
+      "Chris Polk",
+      "Kenjon Barner"
+    ],
+    "answer": "Darren Sproles",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Wes Hopkins was a hard-hitting safety for the Eagles during which era?",
+    "options": [
+      "1983-1993",
+      "1975-1985",
+      "1990-2000",
+      "1978-1988"
+    ],
+    "answer": "1983-1993",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 'Fog Bowl' playoff game in 1988 involved the Eagles vs which team?",
+    "options": [
+      "Chicago Bears",
+      "Washington",
+      "Dallas Cowboys",
+      "New York Giants"
+    ],
+    "answer": "Chicago Bears",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who won the 'Fog Bowl'?",
+    "options": [
+      "Chicago Bears",
+      "Eagles",
+      "The game was postponed",
+      "It ended in a tie"
+    ],
+    "answer": "Chicago Bears",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' 2000 playoff run ended in which round?",
+    "options": [
+      "Divisional Round",
+      "Wild Card",
+      "NFC Championship",
+      "They didn't make the playoffs"
+    ],
+    "answer": "Divisional Round",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which team did the Eagles beat in the 2001 Wild Card round?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "Green Bay Packers",
+      "New York Giants",
+      "Chicago Bears"
+    ],
+    "answer": "Tampa Bay Buccaneers",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles went 12-4 in which Chip Kelly season?",
+    "options": [
+      "None - they never went 12-4 under Kelly",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "answer": "None - they never went 12-4 under Kelly",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the Eagles' best record under Chip Kelly?",
+    "options": [
+      "10-6",
+      "11-5",
+      "9-7",
+      "8-8"
+    ],
+    "answer": "10-6",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 2006 season ended with a Wild Card loss to which team?",
+    "options": [
+      "New Orleans Saints",
+      "Seattle Seahawks",
+      "New York Giants",
+      "Chicago Bears"
+    ],
+    "answer": "New Orleans Saints",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which former Eagle became an NFL executive and later NFL VP of Football Operations?",
+    "options": [
+      "Troy Vincent",
+      "Brian Dawkins",
+      "Donovan McNabb",
+      "Hugh Douglas"
+    ],
+    "answer": "Troy Vincent",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 2019, the Eagles won the NFC East despite having how many wins?",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "7"
+    ],
+    "answer": "9",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 2019 Eagles clinched the division in the final week by beating which team?",
+    "options": [
+      "New York Giants",
+      "Dallas Cowboys",
+      "Washington",
+      "New England Patriots"
+    ],
+    "answer": "New York Giants",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which QB led the 2019 Eagles to the playoffs after Carson Wentz was injured?",
+    "options": [
+      "Carson Wentz wasn't injured that year - he played",
+      "Josh McCown",
+      "Nick Foles",
+      "Nate Sudfeld"
+    ],
+    "answer": "Carson Wentz wasn't injured that year - he played",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles lost to the Seahawks in the 2019 Wild Card game. Who was the Eagles' starting QB?",
+    "options": [
+      "Carson Wentz",
+      "Josh McCown",
+      "Nate Sudfeld",
+      "Jalen Hurts"
+    ],
+    "answer": "Carson Wentz",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Josh McCown came in during that 2019 Wild Card game after Wentz was knocked out. How old was McCown?",
+    "options": [
+      "40",
+      "38",
+      "42",
+      "36"
+    ],
+    "answer": "40",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles traded Carson Wentz to which team in 2021?",
+    "options": [
+      "Indianapolis Colts",
+      "Washington Commanders",
+      "New York Giants",
+      "Chicago Bears"
+    ],
+    "answer": "Indianapolis Colts",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many draft picks did the Eagles receive in the Carson Wentz trade?",
+    "options": [
+      "A 1st and a 3rd",
+      "A 2nd and a 3rd",
+      "Two 1sts",
+      "A 1st and a 2nd"
+    ],
+    "answer": "A 1st and a 3rd",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' famous 44-6 destruction of the Vikings in the 2017 NFC Championship set a record for largest margin of victory in an NFC Championship. True or false?",
+    "options": [
+      "False - the score was 38-7",
+      "True",
+      "The score was 44-6",
+      "The score was 42-7"
+    ],
+    "answer": "False - the score was 38-7",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 2022, the Eagles acquired how many first-round picks?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which 2022 first-round pick was a Georgia DT for the Eagles?",
+    "options": [
+      "Jordan Davis",
+      "Nakobe Dean",
+      "Jalen Carter",
+      "Nolan Smith"
+    ],
+    "answer": "Jordan Davis",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jordan Davis was selected with which overall pick in 2022?",
+    "options": [
+      "13th",
+      "18th",
+      "9th",
+      "22nd"
+    ],
+    "answer": "13th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jalen Carter, a Georgia DT, was drafted by the Eagles in what year?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2023",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "With what overall pick was Jalen Carter drafted?",
+    "options": [
+      "9th",
+      "13th",
+      "5th",
+      "15th"
+    ],
+    "answer": "9th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Nakobe Dean was drafted in what round by the Eagles?",
+    "options": [
+      "3rd",
+      "2nd",
+      "4th",
+      "1st"
+    ],
+    "answer": "3rd",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player wore #65 and was a dominant left tackle for over a decade?",
+    "options": [
+      "Lane Johnson",
+      "Jason Peters",
+      "Tra Thomas",
+      "William Thomas"
+    ],
+    "answer": "Lane Johnson",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lane Johnson was drafted in what round?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What overall pick was Lane Johnson in the 2013 draft?",
+    "options": [
+      "4th",
+      "3rd",
+      "7th",
+      "10th"
+    ],
+    "answer": "4th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player was their 2023 first-round pick at DT from Georgia?",
+    "options": [
+      "Jalen Carter",
+      "Jordan Davis",
+      "Nolan Smith",
+      "Nakobe Dean"
+    ],
+    "answer": "Jalen Carter",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Nolan Smith was drafted by the Eagles in 2023 from which school?",
+    "options": [
+      "Georgia",
+      "Alabama",
+      "Ohio State",
+      "Clemson"
+    ],
+    "answer": "Georgia",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles drafted three Georgia Bulldogs in 2022-2023. True or false?",
+    "options": [
+      "True",
+      "False",
+      "They drafted two",
+      "They drafted four"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Chauncey Gardner-Johnson set an Eagles record with how many interceptions in 2022?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": "6",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Marcus Epps played which position for the Eagles?",
+    "options": [
+      "Safety",
+      "Cornerback",
+      "Linebacker",
+      "Defensive end"
+    ],
+    "answer": "Safety",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Britain Covey plays what role for the Eagles?",
+    "options": [
+      "Punt returner/WR",
+      "Kicker",
+      "Safety",
+      "Running back"
+    ],
+    "answer": "Punt returner/WR",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did Britain Covey attend?",
+    "options": [
+      "Utah",
+      "BYU",
+      "USC",
+      "Stanford"
+    ],
+    "answer": "Utah",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Kenneth Gainwell was drafted in what round?",
+    "options": [
+      "5th",
+      "4th",
+      "6th",
+      "3rd"
+    ],
+    "answer": "5th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' all-time record for most wins in a regular season is how many?",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": "14",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "That 14-win season came in what year?",
+    "options": [
+      "2022",
+      "2017",
+      "2004",
+      "2024"
+    ],
+    "answer": "2022",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles retired the number 44 for which player?",
+    "options": [
+      "Pete Retzlaff",
+      "Tom Brookshier",
+      "Steve Van Buren",
+      "Al Wistert"
+    ],
+    "answer": "Pete Retzlaff",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which number was retired for Al Wistert?",
+    "options": [
+      "70",
+      "60",
+      "75",
+      "80"
+    ],
+    "answer": "70",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Tom Brookshier's retired number is what?",
+    "options": [
+      "40",
+      "42",
+      "44",
+      "20"
+    ],
+    "answer": "40",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player's #15 is retired?",
+    "options": [
+      "Steve Van Buren",
+      "Ron Jaworski",
+      "Randall Cunningham",
+      "Tommy McDonald"
+    ],
+    "answer": "Steve Van Buren",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles selected Jalen Reagor in the 2020 draft. Which star WR was drafted one pick later?",
+    "options": [
+      "Justin Jefferson",
+      "CeeDee Lamb",
+      "Tee Higgins",
+      "Brandon Aiyuk"
+    ],
+    "answer": "Justin Jefferson",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Jalen Reagor over Justin Jefferson pick is considered one of the worst Eagles draft misses. In what round was Reagor taken?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "DeMarco Murray signed with the Eagles in 2015 from which team?",
+    "options": [
+      "Dallas Cowboys",
+      "Tennessee Titans",
+      "Houston Texans",
+      "Oakland Raiders"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "DeMarco Murray's one season in Philly was considered a disaster. How many rushing yards did he have?",
+    "options": [
+      "702",
+      "900",
+      "600",
+      "800"
+    ],
+    "answer": "702",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles head coach drafted DeMarco Murray?",
+    "options": [
+      "Chip Kelly",
+      "Andy Reid",
+      "Doug Pederson",
+      "Nick Sirianni"
+    ],
+    "answer": "Chip Kelly",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Eagles traded Sam Bradford to which team before the 2016 season?",
+    "options": [
+      "Minnesota Vikings",
+      "Arizona Cardinals",
+      "Los Angeles Rams",
+      "New York Jets"
+    ],
+    "answer": "Minnesota Vikings",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What did the Eagles receive for Sam Bradford?",
+    "options": [
+      "A 1st and a 4th round pick",
+      "A 2nd round pick",
+      "A 3rd round pick",
+      "A conditional 1st"
+    ],
+    "answer": "A 1st and a 4th round pick",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 2020 season ended with what record?",
+    "options": [
+      "4-11-1",
+      "5-11",
+      "3-12-1",
+      "6-10"
+    ],
+    "answer": "4-11-1",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "That poor 2020 record gave the Eagles what draft position?",
+    "options": [
+      "6th overall (via trade)",
+      "1st overall",
+      "3rd overall",
+      "10th overall"
+    ],
+    "answer": "6th overall (via trade)",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles used the 6th pick in 2021 to draft whom?",
+    "options": [
+      "DeVonta Smith",
+      "Jalen Hurts",
+      "Jaylen Waddle",
+      "Kyle Pitts"
+    ],
+    "answer": "DeVonta Smith",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "DeVonta Smith wore what number at Alabama?",
+    "options": [
+      "6",
+      "1",
+      "3",
+      "11"
+    ],
+    "answer": "6",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What number does DeVonta Smith wear with the Eagles?",
+    "options": [
+      "6",
+      "1",
+      "3",
+      "11"
+    ],
+    "answer": "6",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Eagles last played in a conference championship game at home in what year?",
+    "options": [
+      "2022",
+      "2017",
+      "2004",
+      "2008"
+    ],
+    "answer": "2022",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many home NFC Championship games did the Eagles win in the 2000s?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles are one of the oldest franchises in the NFL. They are the ___th oldest.",
+    "options": [
+      "5th",
+      "3rd",
+      "8th",
+      "10th"
+    ],
+    "answer": "5th",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB started the most games in franchise history?",
+    "options": [
+      "Donovan McNabb",
+      "Ron Jaworski",
+      "Randall Cunningham",
+      "Carson Wentz"
+    ],
+    "answer": "Donovan McNabb",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Donovan McNabb started approximately how many games as an Eagle?",
+    "options": [
+      "142",
+      "160",
+      "120",
+      "135"
+    ],
+    "answer": "142",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR from the 2004 Super Bowl team was known for always being open but rarely targeted?",
+    "options": [
+      "Todd Pinkston",
+      "Freddie Mitchell",
+      "James Thrash",
+      "Greg Lewis"
+    ],
+    "answer": "Todd Pinkston",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Greg Lewis caught a famous 28-yard game-winning TD from Favre in 2009. But which team was he playing for?",
+    "options": [
+      "Minnesota Vikings",
+      "Philadelphia Eagles",
+      "New England Patriots",
+      "Green Bay Packers"
+    ],
+    "answer": "Minnesota Vikings",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles RB had the nickname 'Duce'?",
+    "options": [
+      "Duce Staley",
+      "Ricky Watters",
+      "Charlie Garner",
+      "Dorsey Levens"
+    ],
+    "answer": "Duce Staley",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Ricky Watters played for the Eagles from 1995 to what year?",
+    "options": [
+      "1997",
+      "1998",
+      "1996",
+      "1999"
+    ],
+    "answer": "1997",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ricky Watters is remembered for what infamous quote during his first Eagles press conference?",
+    "options": [
+      "For who? For what?",
+      "Show me the money",
+      "I'm just here so I don't get fined",
+      "Next question"
+    ],
+    "answer": "For who? For what?",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles great made an iconic tackle on the last play of the 1960 NFL Championship?",
+    "options": [
+      "Chuck Bednarik",
+      "Tom Brookshier",
+      "Maxie Baughan",
+      "Pete Retzlaff"
+    ],
+    "answer": "Chuck Bednarik",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles have won how many NFC East division titles since 2000?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "5"
+    ],
+    "answer": "8",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB started a playoff game at age 23 in his first career start?",
+    "options": [
+      "Jalen Hurts",
+      "Carson Wentz",
+      "Nick Foles",
+      "Donovan McNabb"
+    ],
+    "answer": "Jalen Hurts",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles went undefeated at home in the regular season in which year?",
+    "options": [
+      "2017",
+      "2004",
+      "2022",
+      "All three"
+    ],
+    "answer": "2017",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles coach once worked as an assistant to Andy Reid in Kansas City?",
+    "options": [
+      "Doug Pederson",
+      "Nick Sirianni",
+      "Chip Kelly",
+      "Ray Rhodes"
+    ],
+    "answer": "Doug Pederson",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Ray Rhodes coached the Eagles from 1995 to what year?",
+    "options": [
+      "1998",
+      "1997",
+      "1999",
+      "1996"
+    ],
+    "answer": "1998",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles coach won NFL Coach of the Year in 1995?",
+    "options": [
+      "Ray Rhodes",
+      "Andy Reid",
+      "Rich Kotite",
+      "Buddy Ryan"
+    ],
+    "answer": "Ray Rhodes",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 2022 defense ranked what in the NFL in points allowed?",
+    "options": [
+      "1st",
+      "3rd",
+      "5th",
+      "7th"
+    ],
+    "answer": "1st",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles WR caught a pass from a lineman on a trick play in the 2017 NFC Divisional game?",
+    "options": [
+      "No such play happened",
+      "Alshon Jeffery",
+      "Nelson Agholor",
+      "Torrey Smith"
+    ],
+    "answer": "No such play happened",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles beat which team 41-33 in Super Bowl LII?",
+    "options": [
+      "New England Patriots",
+      "Pittsburgh Steelers",
+      "Dallas Cowboys",
+      "Green Bay Packers"
+    ],
+    "answer": "New England Patriots",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Tom Brady threw for how many yards in Super Bowl LII despite losing?",
+    "options": [
+      "505",
+      "450",
+      "480",
+      "520"
+    ],
+    "answer": "505",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' defense forced how many turnovers in Super Bowl LII?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Patrick Robinson's pick-six in Super Bowl LII covered how many yards?",
+    "options": [
+      "50",
+      "37",
+      "45",
+      "62"
+    ],
+    "answer": "50",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "LeGarrette Blount scored a rushing TD in Super Bowl LII from how many yards out?",
+    "options": [
+      "21",
+      "15",
+      "11",
+      "5"
+    ],
+    "answer": "21",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player fumbled in the first quarter of Super Bowl LII but the team recovered?",
+    "options": [
+      "It was a Patriots fumble, not Eagles",
+      "LeGarrette Blount",
+      "Nick Foles",
+      "Corey Clement"
+    ],
+    "answer": "It was a Patriots fumble, not Eagles",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Super Bowl LII was the first Super Bowl played in which city?",
+    "options": [
+      "Minneapolis",
+      "Houston",
+      "Atlanta",
+      "Indianapolis"
+    ],
+    "answer": "Minneapolis",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "At what venue was Super Bowl LII played?",
+    "options": [
+      "U.S. Bank Stadium",
+      "MetLife Stadium",
+      "Mercedes-Benz Stadium",
+      "NRG Stadium"
+    ],
+    "answer": "U.S. Bank Stadium",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Philly Special was called on what down and distance?",
+    "options": [
+      "4th and goal",
+      "3rd and goal",
+      "4th and 1",
+      "3rd and 1"
+    ],
+    "answer": "4th and goal",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "After winning Super Bowl LII, the Eagles held their parade on what date?",
+    "options": [
+      "February 8, 2018",
+      "February 5, 2018",
+      "February 10, 2018",
+      "February 6, 2018"
+    ],
+    "answer": "February 8, 2018",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Approximately how many people attended the Eagles' Super Bowl parade?",
+    "options": [
+      "700,000",
+      "500,000",
+      "1 million",
+      "300,000"
+    ],
+    "answer": "700,000",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles cheerleaders-turned-actress is known for her NFL career?",
+    "options": [
+      "None specifically famous as both",
+      "Jessica Simpson",
+      "Kate Upton",
+      "Eva Longoria"
+    ],
+    "answer": "None specifically famous as both",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles are the only NFC East team to have never played in the AFL. True or false?",
+    "options": [
+      "True",
+      "False",
+      "Dallas was in the AFL",
+      "The Giants were in the AFL"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What seed were the Eagles when they won Super Bowl LII?",
+    "options": [
+      "1st seed",
+      "2nd seed",
+      "3rd seed",
+      "4th seed"
+    ],
+    "answer": "1st seed",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What seed were the Eagles when they lost Super Bowl LVII?",
+    "options": [
+      "1st seed",
+      "2nd seed",
+      "3rd seed",
+      "4th seed"
+    ],
+    "answer": "1st seed",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles backup QB famously said 'An ergo coach' in a viral interview?",
+    "options": [
+      "None - this isn't a real quote",
+      "Nick Foles",
+      "Nate Sudfeld",
+      "Josh McCown"
+    ],
+    "answer": "None - this isn't a real quote",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 2024 first-round pick was used on which player?",
+    "options": [
+      "Quinyon Mitchell",
+      "Nolan Smith",
+      "Jalen Carter",
+      "Cooper DeJean"
+    ],
+    "answer": "Quinyon Mitchell",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cooper DeJean was drafted by the Eagles in 2024 from which school?",
+    "options": [
+      "Iowa",
+      "Michigan",
+      "Ohio State",
+      "Penn State"
+    ],
+    "answer": "Iowa",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles signed Saquon Barkley in 2024 to a contract worth approximately how much?",
+    "options": [
+      "$37.75 million",
+      "$50 million",
+      "$30 million",
+      "$25 million"
+    ],
+    "answer": "$37.75 million",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2024 season, the Eagles made it to which round of the playoffs?",
+    "options": [
+      "Super Bowl",
+      "NFC Championship",
+      "Divisional Round",
+      "Wild Card"
+    ],
+    "answer": "Super Bowl",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "C.J. Gardner-Johnson played what position for the Eagles?",
+    "options": [
+      "Safety",
+      "Cornerback",
+      "Linebacker",
+      "Nickel corner"
+    ],
+    "answer": "Safety",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Avonte Maddox plays what position?",
+    "options": [
+      "Slot cornerback",
+      "Safety",
+      "Outside cornerback",
+      "Linebacker"
+    ],
+    "answer": "Slot cornerback",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles kicker has been with the team since 2017?",
+    "options": [
+      "Jake Elliott",
+      "David Akers",
+      "Cody Parkey",
+      "Cameron Dicker"
+    ],
+    "answer": "Jake Elliott",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jake Elliott attended which college?",
+    "options": [
+      "Memphis",
+      "Cincinnati",
+      "SMU",
+      "Houston"
+    ],
+    "answer": "Memphis",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Arryn Siposs, the Eagles' punter, is from which country?",
+    "options": [
+      "Australia",
+      "England",
+      "South Africa",
+      "Ireland"
+    ],
+    "answer": "Australia",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' team store is located at what venue?",
+    "options": [
+      "Lincoln Financial Field",
+      "NovaCare Complex",
+      "Cherry Hill Mall",
+      "King of Prussia Mall"
+    ],
+    "answer": "Lincoln Financial Field",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the tunnel that Eagles players run through at The Linc?",
+    "options": [
+      "The Eagles Tunnel",
+      "The Nest Tunnel",
+      "The Linc Tunnel",
+      "It has no special name"
+    ],
+    "answer": "The Eagles Tunnel",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lincoln Financial Field was completed in what year?",
+    "options": [
+      "2003",
+      "2002",
+      "2004",
+      "2001"
+    ],
+    "answer": "2003",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Approximately how much did Lincoln Financial Field cost to build?",
+    "options": [
+      "$512 million",
+      "$750 million",
+      "$350 million",
+      "$1 billion"
+    ],
+    "answer": "$512 million",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Veterans Stadium hosted its last Eagles game in January of what year?",
+    "options": [
+      "2003",
+      "2004",
+      "2002",
+      "2001"
+    ],
+    "answer": "2003",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles have had how many head coaches in their history (through 2025)?",
+    "options": [
+      "23",
+      "20",
+      "25",
+      "18"
+    ],
+    "answer": "23",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Nick Sirianni was previously an offensive coordinator for which NFL team?",
+    "options": [
+      "Indianapolis Colts",
+      "Kansas City Chiefs",
+      "Los Angeles Chargers",
+      "San Diego Chargers"
+    ],
+    "answer": "Indianapolis Colts",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles coach served as an interim head coach for one game in 2015?",
+    "options": [
+      "Pat Shurmur",
+      "Jim Schwartz",
+      "Duce Staley",
+      "John DeFilippo"
+    ],
+    "answer": "Pat Shurmur",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' team headquarters is located in what Philadelphia neighborhood?",
+    "options": [
+      "South Philadelphia",
+      "Center City",
+      "Manayunk",
+      "West Philadelphia"
+    ],
+    "answer": "South Philadelphia",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Lincoln Financial Field has what type of playing surface?",
+    "options": [
+      "Natural grass",
+      "Artificial turf",
+      "Hybrid grass",
+      "FieldTurf"
+    ],
+    "answer": "Natural grass",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Veterans Stadium had what shape?",
+    "options": [
+      "Circular (cookie-cutter)",
+      "Horseshoe",
+      "Rectangle",
+      "Dome"
+    ],
+    "answer": "Circular (cookie-cutter)",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which concert act performed at the first event at Lincoln Financial Field?",
+    "options": [
+      "Bon Jovi",
+      "Bruce Springsteen",
+      "Dave Matthews Band",
+      "U2"
+    ],
+    "answer": "Bon Jovi",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' radio broadcast team has been on which station?",
+    "options": [
+      "94 WIP",
+      "97.5 The Fanatic",
+      "610 WIP",
+      "Multiple stations over the years"
+    ],
+    "answer": "Multiple stations over the years",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Merrill Reese has been the Eagles' play-by-play radio voice since what year?",
+    "options": [
+      "1977",
+      "1980",
+      "1975",
+      "1983"
+    ],
+    "answer": "1977",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Eagles' color analyst alongside Merrill Reese for many years?",
+    "options": [
+      "Mike Quick",
+      "Stan Walters",
+      "David Akers",
+      "Ron Jaworski"
+    ],
+    "answer": "Mike Quick",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles hold the NFL record for most consecutive home wins with how many?",
+    "options": [
+      "They don't hold this record",
+      "10",
+      "14",
+      "12"
+    ],
+    "answer": "They don't hold this record",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the Eagles' record in overtime games in the 2022 season?",
+    "options": [
+      "1-0",
+      "0-1",
+      "2-0",
+      "They had no OT games"
+    ],
+    "answer": "They had no OT games",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles traded up to #2 overall in 2016 by trading with which team?",
+    "options": [
+      "Cleveland Browns",
+      "Tennessee Titans",
+      "Los Angeles Rams",
+      "Chicago Bears"
+    ],
+    "answer": "Cleveland Browns",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the 2017 Divisional Round, the Eagles beat which team?",
+    "options": [
+      "Atlanta Falcons",
+      "Minnesota Vikings",
+      "New Orleans Saints",
+      "Carolina Panthers"
+    ],
+    "answer": "Atlanta Falcons",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the score of the 2017 Divisional Round Eagles vs Falcons game?",
+    "options": [
+      "15-10",
+      "20-14",
+      "10-9",
+      "21-17"
+    ],
+    "answer": "15-10",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles kicker hit a clutch 53-yard field goal in the 2017 Divisional game vs Atlanta?",
+    "options": [
+      "Jake Elliott",
+      "David Akers",
+      "Cody Parkey",
+      "Caleb Sturgis"
+    ],
+    "answer": "Jake Elliott",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' 2010 season featured a Monday Night Football 'Miracle' comeback. Which QB led it?",
+    "options": [
+      "Michael Vick",
+      "Kevin Kolb",
+      "Donovan McNabb",
+      "Nick Foles"
+    ],
+    "answer": "Michael Vick",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Michael Vick threw for how many TDs in the 2010 Miracle at the Meadowlands II game?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR had a 88-yard TD catch in the 2010 Miracle game?",
+    "options": [
+      "DeSean Jackson",
+      "Jeremy Maclin",
+      "Jason Avant",
+      "Riley Cooper"
+    ],
+    "answer": "Jeremy Maclin",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' famous 'Gang Green' defense of 1991 allowed how many points per game?",
+    "options": [
+      "12.8",
+      "14.2",
+      "15.6",
+      "11.5"
+    ],
+    "answer": "12.8",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Seth Joyner played linebacker for the Eagles from 1986 to what year?",
+    "options": [
+      "1993",
+      "1992",
+      "1994",
+      "1991"
+    ],
+    "answer": "1993",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player was the first unanimous All-American in 1948?",
+    "options": [
+      "Chuck Bednarik",
+      "Steve Van Buren",
+      "Alex Wojciechowicz",
+      "Pete Pihos"
+    ],
+    "answer": "Chuck Bednarik",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 1991 defense set a team record with how many sacks?",
+    "options": [
+      "55",
+      "50",
+      "60",
+      "48"
+    ],
+    "answer": "55",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Reggie White left the Eagles in 1993 for which team?",
+    "options": [
+      "Green Bay Packers",
+      "Carolina Panthers",
+      "Minnesota Vikings",
+      "Tennessee Titans"
+    ],
+    "answer": "Green Bay Packers",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The 'Bounty Bowl' controversy in 1989 involved the Eagles and which team?",
+    "options": [
+      "Dallas Cowboys",
+      "Washington",
+      "New York Giants",
+      "Phoenix Cardinals"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Cowboys coach who accused Buddy Ryan of placing bounties?",
+    "options": [
+      "Jimmy Johnson",
+      "Tom Landry",
+      "Barry Switzer",
+      "Dave Campo"
+    ],
+    "answer": "Jimmy Johnson",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' 2003 regular season record was what?",
+    "options": [
+      "12-4",
+      "13-3",
+      "11-5",
+      "10-6"
+    ],
+    "answer": "12-4",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 2002, the Eagles went how many games before their first home loss?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "answer": "9",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles drafted Kevin Kolb to eventually replace McNabb. In what round was Kolb drafted?",
+    "options": [
+      "2nd",
+      "1st",
+      "3rd",
+      "4th"
+    ],
+    "answer": "2nd",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Kevin Kolb was traded to which team in 2011?",
+    "options": [
+      "Arizona Cardinals",
+      "Miami Dolphins",
+      "Kansas City Chiefs",
+      "Jacksonville Jaguars"
+    ],
+    "answer": "Arizona Cardinals",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB threw a famous last-second TD to win against the Giants in a 2010 game?",
+    "options": [
+      "Michael Vick",
+      "DeSean Jackson scored on a punt return",
+      "Kevin Kolb",
+      "Donovan McNabb"
+    ],
+    "answer": "DeSean Jackson scored on a punt return",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles selected Freddie Mitchell in the first round of which draft?",
+    "options": [
+      "2001",
+      "2000",
+      "2002",
+      "2003"
+    ],
+    "answer": "2001",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which NFL team did Terrell Owens go to after his ugly departure from the Eagles?",
+    "options": [
+      "Dallas Cowboys",
+      "Buffalo Bills",
+      "Cincinnati Bengals",
+      "San Francisco 49ers"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "T.O.'s infamous driveway sit-ups press conference happened in what year?",
+    "options": [
+      "2005",
+      "2004",
+      "2006",
+      "2003"
+    ],
+    "answer": "2005",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player wore #36 and was a versatile RB/WR threat from 2002-2009?",
+    "options": [
+      "Brian Westbrook",
+      "Duce Staley",
+      "Correll Buckhalter",
+      "Thomas Tapeh"
+    ],
+    "answer": "Brian Westbrook",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Correll Buckhalter played RB for the Eagles from 2001 to what year?",
+    "options": [
+      "2008",
+      "2007",
+      "2009",
+      "2006"
+    ],
+    "answer": "2008",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player had a fumble return for a TD in the 2004 NFC Championship?",
+    "options": [
+      "Brian Dawkins",
+      "Jeremiah Trotter",
+      "Michael Lewis",
+      "Lito Sheppard"
+    ],
+    "answer": "Brian Dawkins",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 2004 NFC Championship was played at Lincoln Financial Field against whom?",
+    "options": [
+      "Atlanta Falcons",
+      "Minnesota Vikings",
+      "St. Louis Rams",
+      "Green Bay Packers"
+    ],
+    "answer": "Atlanta Falcons",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the score of the 2004 NFC Championship Eagles vs Falcons game?",
+    "options": [
+      "27-10",
+      "24-14",
+      "31-17",
+      "20-10"
+    ],
+    "answer": "27-10",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Michael Vick's 'Monday Night Massacre' against Washington in 2010 saw him throw how many TDs?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+    ],
+    "answer": "4",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Michael Vick also rushed for how many TDs in that same 2010 Washington game?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The final score of the 2010 Eagles-Washington Monday Night Football game was what?",
+    "options": [
+      "59-28",
+      "56-21",
+      "52-20",
+      "48-24"
+    ],
+    "answer": "59-28",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "That 59 points vs Washington was the most points ever scored on Monday Night Football at the time. True or false?",
+    "options": [
+      "True",
+      "False",
+      "It was 2nd most",
+      "It was tied for most"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles receiver had a game-winning catch from McNabb to beat Green Bay 17-14 in a 2003 playoff game?",
+    "options": [
+      "Freddie Mitchell didn't catch the game-winner",
+      "Todd Pinkston",
+      "James Thrash",
+      "Greg Lewis"
+    ],
+    "answer": "Freddie Mitchell didn't catch the game-winner",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "David Akers played for the Eagles from 1999 to what year?",
+    "options": [
+      "2010",
+      "2011",
+      "2009",
+      "2012"
+    ],
+    "answer": "2010",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "David Akers holds the Eagles record for career points scored with approximately how many?",
+    "options": [
+      "1,323",
+      "1,200",
+      "1,100",
+      "1,400"
+    ],
+    "answer": "1,323",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bobby Walston, the Eagles' second all-time scorer, played during which decade?",
+    "options": [
+      "1950s-1960s",
+      "1940s-1950s",
+      "1960s-1970s",
+      "1970s-1980s"
+    ],
+    "answer": "1950s-1960s",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles QB led the NFL in TD passes in 2013?",
+    "options": [
+      "Nick Foles (tied)",
+      "Peyton Manning",
+      "Drew Brees",
+      "Aaron Rodgers"
+    ],
+    "answer": "Nick Foles (tied)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was Nick Foles' TD-to-INT ratio in 2013?",
+    "options": [
+      "27:2",
+      "25:5",
+      "22:3",
+      "30:4"
+    ],
+    "answer": "27:2",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Chip Kelly's 'sports science' approach included monitoring players' what?",
+    "options": [
+      "Sleep, hydration, smoothies",
+      "Heart rate only",
+      "Film study hours",
+      "Weight only"
+    ],
+    "answer": "Sleep, hydration, smoothies",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Chip Kelly was fired mid-season in which year?",
+    "options": [
+      "He was fired after the 2015 season, not mid-season",
+      "2015",
+      "2014",
+      "He was fired mid-2015"
+    ],
+    "answer": "He was fired after the 2015 season, not mid-season",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which interim head coach finished the 2015 season after Chip Kelly?",
+    "options": [
+      "Pat Shurmur",
+      "Duce Staley",
+      "Jim Schwartz",
+      "Dave Fipp"
+    ],
+    "answer": "Pat Shurmur",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' all-time leader in punt return yards is whom?",
+    "options": [
+      "Brian Mitchell",
+      "DeSean Jackson",
+      "Darren Sproles",
+      "Allen Rossum"
+    ],
+    "answer": "Brian Mitchell",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brian Mitchell played for the Eagles from 2000 to what year?",
+    "options": [
+      "2002",
+      "2003",
+      "2001",
+      "2004"
+    ],
+    "answer": "2002",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player was the first to return two punts for TDs in one game?",
+    "options": [
+      "DeSean Jackson",
+      "Brian Mitchell",
+      "Eric Allen",
+      "Vai Sikahema"
+    ],
+    "answer": "Eric Allen",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Vai Sikahema was the first NFL player to punch what after a TD return?",
+    "options": [
+      "The goal post padding",
+      "A cameraman",
+      "The opposing mascot",
+      "The ball"
+    ],
+    "answer": "The goal post padding",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles RB had 1,000+ rushing yards and 500+ receiving yards in 2004?",
+    "options": [
+      "Brian Westbrook",
+      "Duce Staley",
+      "Dorsey Levens",
+      "Correll Buckhalter"
+    ],
+    "answer": "Brian Westbrook",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles' rivalry with the New York Giants dates back to what year?",
+    "options": [
+      "1933",
+      "1925",
+      "1940",
+      "1950"
+    ],
+    "answer": "1933",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles QB threw the most INTs in a single season (1952)?",
+    "options": [
+      "Bobby Thomason",
+      "Adrian Burk",
+      "Tommy Thompson",
+      "Norm Van Brocklin"
+    ],
+    "answer": "Bobby Thomason",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Adrian Burk threw how many TD passes in a 1954 game, tying an NFL record?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "answer": "7",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Norm Van Brocklin led the Eagles to the 1960 title. What was his nickname?",
+    "options": [
+      "The Dutchman",
+      "Dutch",
+      "The Flying Dutchman",
+      "Norms"
+    ],
+    "answer": "The Dutchman",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Norm Van Brocklin was traded to the Eagles from which team?",
+    "options": [
+      "Los Angeles Rams",
+      "Cleveland Browns",
+      "Baltimore Colts",
+      "Chicago Bears"
+    ],
+    "answer": "Los Angeles Rams",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' cheerleading squad was originally formed in what year?",
+    "options": [
+      "1948",
+      "1960",
+      "1954",
+      "1970"
+    ],
+    "answer": "1948",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player caught 12 passes for 171 yards in a 2004 Monday Night Football game?",
+    "options": [
+      "Terrell Owens",
+      "Brian Westbrook",
+      "Todd Pinkston",
+      "L.J. Smith"
+    ],
+    "answer": "Terrell Owens",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 44-6 NFC Championship win in 2017 was against which opponent?",
+    "options": [
+      "The score was 38-7 vs Minnesota",
+      "Atlanta Falcons",
+      "New Orleans Saints",
+      "Green Bay Packers"
+    ],
+    "answer": "The score was 38-7 vs Minnesota",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles LB had 4 sacks in a game against the Giants in 2006?",
+    "options": [
+      "Trent Cole",
+      "Jeremiah Trotter",
+      "Dhani Jones",
+      "Takeo Spikes"
+    ],
+    "answer": "Trent Cole",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Cam Jurgens was drafted to replace which retiring Eagle?",
+    "options": [
+      "Jason Kelce",
+      "Jason Peters",
+      "Lane Johnson",
+      "Brandon Brooks"
+    ],
+    "answer": "Jason Kelce",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What position does Cam Jurgens play?",
+    "options": [
+      "Center",
+      "Guard",
+      "Tackle",
+      "Tight end"
+    ],
+    "answer": "Center",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles special teamer was a long snapper and fan favorite from 2006-2017?",
+    "options": [
+      "Jon Dorenbos",
+      "Mike Bartrum",
+      "Lonie Paxton",
+      "Patrick Mannelly"
+    ],
+    "answer": "Jon Dorenbos",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Eagles signed Saquon Barkley away from which NFC East rival in 2024?",
+    "options": [
+      "New York Giants",
+      "Dallas Cowboys",
+      "Washington Commanders",
+      "He was a free agent from Pittsburgh"
+    ],
+    "answer": "New York Giants",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Saquon Barkley was the #2 overall pick in the 2018 NFL Draft. Which team drafted him?",
+    "options": [
+      "New York Giants",
+      "Philadelphia Eagles",
+      "Cleveland Browns",
+      "New York Jets"
+    ],
+    "answer": "New York Giants",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles player won Defensive Rookie of the Year in the franchise's history?",
+    "options": [
+      "No Eagle has won this award",
+      "Clyde Simmons",
+      "Jerome Brown",
+      "Seth Joyner"
+    ],
+    "answer": "No Eagle has won this award",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' biggest comeback in franchise history saw them overcome a deficit of how many points?",
+    "options": [
+      "21",
+      "17",
+      "24",
+      "28"
+    ],
+    "answer": "21",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "That comeback was in the 2010 Miracle at the New Meadowlands game. True or false?",
+    "options": [
+      "False - there have been larger comebacks",
+      "True",
+      "The biggest was 24 points",
+      "The biggest was 28 points"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles have played in how many Thanksgiving Day games?",
+    "options": [
+      "Multiple",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": "Multiple",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles player scored 3 TDs on Thanksgiving 2014 vs Dallas?",
+    "options": [
+      "Mark Sanchez",
+      "Jeremy Maclin",
+      "LeSean McCoy",
+      "Darren Sproles"
+    ],
+    "answer": "Mark Sanchez",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' team song 'Fly Eagles Fly' was written by whom?",
+    "options": [
+      "It was a group effort",
+      "Frank Sinatra",
+      "The E Street Band",
+      "Patti LaBelle"
+    ],
+    "answer": "It was a group effort",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Patti LaBelle performed what at the Eagles' Super Bowl parade?",
+    "options": [
+      "She didn't perform at the parade",
+      "Fly Eagles Fly",
+      "Lady Marmalade",
+      "The National Anthem"
+    ],
+    "answer": "She didn't perform at the parade",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles player became a beloved local figure and opened a hot dog stand?",
+    "options": [
+      "This is not a widely known story",
+      "Vince Papale",
+      "Chuck Bednarik",
+      "Jason Kelce"
+    ],
+    "answer": "This is not a widely known story",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jason Kelce retired after which season?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2023",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "After retiring, Jason Kelce joined which media outlet?",
+    "options": [
+      "ESPN",
+      "Fox Sports",
+      "NBC",
+      "NFL Network"
+    ],
+    "answer": "ESPN",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jason and Travis Kelce co-host which popular podcast?",
+    "options": [
+      "New Heights",
+      "Brothers in Arms",
+      "Kelce Podcast",
+      "The Green Room"
+    ],
+    "answer": "New Heights",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jalen Hurts was named to his first Pro Bowl after which season?",
+    "options": [
+      "2022",
+      "2023",
+      "2021",
+      "2024"
+    ],
+    "answer": "2022",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many passing TDs did Jalen Hurts throw in the 2022 regular season?",
+    "options": [
+      "35",
+      "27",
+      "22",
+      "30"
+    ],
+    "answer": "35",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many rushing TDs did Jalen Hurts score in the 2022 season?",
+    "options": [
+      "13",
+      "10",
+      "15",
+      "8"
+    ],
+    "answer": "13",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' 2004 roster featured how many Pro Bowl selections?",
+    "options": [
+      "9",
+      "7",
+      "6",
+      "11"
+    ],
+    "answer": "9",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles DE from the 2017 Super Bowl team later became a popular TV analyst?",
+    "options": [
+      "Chris Long",
+      "Brandon Graham",
+      "Vinny Curry",
+      "Derek Barnett"
+    ],
+    "answer": "Chris Long",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles selected Derek Barnett in the 1st round of which draft?",
+    "options": [
+      "2017",
+      "2018",
+      "2016",
+      "2019"
+    ],
+    "answer": "2017",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Derek Barnett attended which college?",
+    "options": [
+      "Tennessee",
+      "Clemson",
+      "Georgia",
+      "Florida"
+    ],
+    "answer": "Tennessee",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles WR had 104 receptions for 1,169 yards in the 2022 season?",
+    "options": [
+      "DeVonta Smith",
+      "A.J. Brown",
+      "Quez Watkins",
+      "Zach Pascal"
+    ],
+    "answer": "DeVonta Smith",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles have won the NFC East in back-to-back years how many times since 2000?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Miles Sanders was drafted by the Eagles in what year?",
+    "options": [
+      "2019",
+      "2020",
+      "2018",
+      "2021"
+    ],
+    "answer": "2019",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What college did Miles Sanders attend?",
+    "options": [
+      "Penn State",
+      "Michigan",
+      "Ohio State",
+      "Alabama"
+    ],
+    "answer": "Penn State",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Boston Scott earned what nickname with the Eagles?",
+    "options": [
+      "Giant Killer",
+      "The Undersized Weapon",
+      "Mini McCoy",
+      "Short Stack"
+    ],
+    "answer": "Giant Killer",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why was Boston Scott called 'Giant Killer'?",
+    "options": [
+      "He scored multiple TDs against the NY Giants",
+      "He was small but fast",
+      "He killed a spider in the locker room",
+      "His last name is Scott"
+    ],
+    "answer": "He scored multiple TDs against the NY Giants",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Eagles coach was the first African American to coach in a Super Bowl for the NFC?",
+    "options": [
+      "No Eagles coach holds this distinction",
+      "Doug Pederson",
+      "Andy Reid",
+      "Buddy Ryan"
+    ],
+    "answer": "No Eagles coach holds this distinction",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' green alternate helmets with a wing design debuted in what decade?",
+    "options": [
+      "1940s",
+      "1950s",
+      "1960s",
+      "1930s"
+    ],
+    "answer": "1940s",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The wing design on the Eagles' helmet is unique because it goes from front to what?",
+    "options": [
+      "Back of the helmet",
+      "The side only",
+      "The top",
+      "The face mask"
+    ],
+    "answer": "Back of the helmet",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Eagles helmets are midnight green with what color wings?",
+    "options": [
+      "White with a dark outline",
+      "Silver",
+      "Black",
+      "Green"
+    ],
+    "answer": "White with a dark outline",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles coach has the most playoff wins?",
+    "options": [
+      "Andy Reid",
+      "Doug Pederson",
+      "Nick Sirianni",
+      "Dick Vermeil"
+    ],
+    "answer": "Andy Reid",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Andy Reid won how many playoff games as Eagles coach?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "6"
+    ],
+    "answer": "10",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Doug Pederson won how many playoff games as Eagles coach?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "4",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Eagles' defense in 2017 was known by what nickname?",
+    "options": [
+      "No specific widely-used nickname",
+      "Gang Green",
+      "The Mean Green",
+      "Steel Curtain Jr."
+    ],
+    "answer": "No specific widely-used nickname",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles special teams coordinator has been with the team since 2013?",
+    "options": [
+      "Michael Clay",
+      "Dave Fipp",
+      "Bobby April",
+      "John Harbaugh"
+    ],
+    "answer": "Michael Clay",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "John Harbaugh was the Eagles' special teams coordinator before becoming head coach of which team?",
+    "options": [
+      "Baltimore Ravens",
+      "Michigan (college)",
+      "Cincinnati Bengals",
+      "Detroit Lions"
+    ],
+    "answer": "Baltimore Ravens",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Sean McDermott was the Eagles' defensive coordinator before becoming head coach of which team?",
+    "options": [
+      "Buffalo Bills",
+      "Carolina Panthers",
+      "He went to Carolina first as DC",
+      "He went directly to Buffalo"
+    ],
+    "answer": "He went to Carolina first as DC",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Eagles assistant later became head coach of the Detroit Lions?",
+    "options": [
+      "No Eagles assistant became Lions HC directly",
+      "Jim Schwartz",
+      "Matt Patricia",
+      "Dan Campbell"
+    ],
+    "answer": "No Eagles assistant became Lions HC directly",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jim Schwartz, the Eagles' DC, was previously head coach of which team?",
+    "options": [
+      "Detroit Lions",
+      "Tennessee Titans",
+      "Buffalo Bills",
+      "Cleveland Browns"
+    ],
+    "answer": "Detroit Lions",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Eagles starting QB was benched in favor of Jalen Hurts in 2020?",
+    "options": [
+      "Carson Wentz",
+      "Nate Sudfeld",
+      "Josh McCown",
+      "Nick Foles"
+    ],
+    "answer": "Carson Wentz",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The controversial benching of Jalen Hurts for Nate Sudfeld in Week 17 of 2020 upset which NFC East rival?",
+    "options": [
+      "New York Giants",
+      "Washington",
+      "Dallas Cowboys",
+      "All of them"
+    ],
+    "answer": "New York Giants",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Eagles went 4-11-1 in 2020. What was unusual about the tie?",
+    "options": [
+      "It was against the Cincinnati Bengals",
+      "It was the first tie in Eagles history",
+      "Both teams scored 23",
+      "The tie was in overtime"
+    ],
+    "answer": "It was against the Cincinnati Bengals",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lincoln Financial Field hosted the 2024 Army-Navy game. True or false?",
+    "options": [
+      "True",
+      "False",
+      "It was at MetLife",
+      "It was at FedEx Field"
+    ],
+    "answer": "True",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Army-Navy game has been played at Lincoln Financial Field how many times?",
+    "options": [
+      "Multiple times",
+      "Once",
+      "Never",
+      "Twice"
+    ],
+    "answer": "Multiple times",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  }
+]
